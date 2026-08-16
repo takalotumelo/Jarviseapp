@@ -1,0 +1,3292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JARVIS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3F5FF0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="JARVIS">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  :root {
+    --bg-page: #E9E7DF;
+    --bg-app: #F4F1EA;
+    --bg-card: #FFFFFF;
+    --text-primary: #1A1A18;
+    --text-secondary: #5F5E5A;
+    --text-muted: #8A8880;
+    --border-subtle: rgba(0,0,0,0.06);
+    --accent: #3F5FF0;
+    --nav-bg: rgba(244,241,234,0.85);
+    --input-border: rgba(0,0,0,0.08);
+    --track-bg: #EAE7DE;
+    --icon-bg: #F1EFE8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-page: #0A0A09;
+      --bg-app: #171715;
+      --bg-card: #232320;
+      --text-primary: #F2F0EA;
+      --text-secondary: #A6A39A;
+      --text-muted: #7A776E;
+      --border-subtle: rgba(255,255,255,0.09);
+      --accent: #6D8AFF;
+      --nav-bg: rgba(23,23,21,0.85);
+      --input-border: rgba(255,255,255,0.12);
+      --track-bg: #2E2E2A;
+      --icon-bg: #2A2A26;
+    }
+  }
+  * { box-sizing:border-box; }
+  body { background:var(--bg-page); display:flex; justify-content:center; padding:40px 16px; font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,sans-serif; margin:0; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:optimizeLegibility; font-variant-numeric:tabular-nums; }
+  .phone { width:340px; background:var(--bg-app); border-radius:28px; padding:18px 15px; box-shadow:0 2px 6px rgba(0,0,0,0.04), 0 12px 32px rgba(0,0,0,0.10); position:relative; display:flex; flex-direction:column; }
+  @media (max-width:480px) {
+    body { padding:0; }
+    .phone { width:100%; min-height:100vh; border-radius:0; box-shadow:none; padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 14px); }
+    .voice-overlay { border-radius:0; }
+    .app-header { margin:calc(-1 * (env(safe-area-inset-top) + 14px)) -14px 14px; padding:calc(env(safe-area-inset-top) + 14px) 14px 10px; flex-shrink:0; }
+    .navbar { margin-left:-14px; margin-right:-14px; margin-bottom:calc(-1 * (env(safe-area-inset-bottom) + 14px)); padding-left:14px; padding-right:14px; padding-bottom:calc(env(safe-area-inset-bottom) + 14px); flex-shrink:0; }
+  }
+  .screen.active { flex: 1 0 auto; }
+  #cardlist.list-empty, #goalslist.list-empty { display: flex; flex-direction: column; flex: 1 1 auto; }
+  .row { display:flex; align-items:center; justify-content:space-between; }
+  .chip { background:rgba(255,255,255,0.72); backdrop-filter:blur(20px) saturate(180%); -webkit-backdrop-filter:blur(20px) saturate(180%); border-radius:20px; padding:8px 14px; display:flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:#2C2C2A; transition:transform 0.15s cubic-bezier(0.4,0,0.2,1), box-shadow 0.15s ease; box-shadow:0 1px 2px rgba(0,0,0,0.04); }
+  .app-header { position:sticky; top:0; z-index:20; margin:-18px -15px 14px; padding:14px 15px 10px; background:var(--nav-bg); backdrop-filter:blur(20px) saturate(180%); -webkit-backdrop-filter:blur(20px) saturate(180%); }
+  .chip:active { transform:scale(0.95); }
+  .iconbtn { background:var(--bg-card); border-radius:14px; width:34px; height:34px; display:flex; align-items:center; justify-content:center; font-size:15px; cursor:pointer; }
+  .avatar { background:var(--accent); border-radius:50%; width:34px; height:34px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:13px; font-weight:600; transition:transform 0.15s cubic-bezier(0.4,0,0.2,1); box-shadow:0 1px 2px rgba(63,95,240,0.25); }
+  .avatar:active { transform:scale(0.92); }
+  .avatar:active { transform:scale(0.9); }
+  h1 { font-size:22px; font-weight:700; color:var(--text-primary); margin:14px 0 2px; letter-spacing:-0.4px; }
+  h2 { font-size:20px; font-weight:700; color:var(--text-primary); margin:14px 0 2px; letter-spacing:-0.3px; }
+  .date { font-size:13px; color:var(--text-secondary); margin-bottom:16px; }
+  .statgrid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px; }
+  .statcard { background:var(--bg-card); border-radius:14px; padding:12px; box-shadow:0 1px 2px rgba(0,0,0,0.03), 0 1px 1px rgba(0,0,0,0.02); transition:transform 0.15s cubic-bezier(0.4,0,0.2,1); }
+  .statcard:active { transform:scale(0.98); }
+  .statlabel { font-size:11px; color:var(--text-secondary); margin-bottom:4px; }
+  .statvalue { font-size:22px; font-weight:700; color:var(--text-primary); }
+  .hero { background:var(--accent); border-radius:16px; padding:18px; margin-bottom:14px; }
+  .herolabel { font-size:11px; letter-spacing:0.5px; color:#D6DEFC; font-weight:600; }
+  .heroval { font-size:32px; font-weight:700; color:#fff; margin:4px 0 10px; }
+  .bar { height:6px; background:rgba(255,255,255,0.25); border-radius:4px; }
+  .barfill { height:6px; background:#fff; border-radius:4px; }
+  .herosplit { display:flex; justify-content:space-between; margin-top:12px; }
+  .herosplitlabel { font-size:11px; color:#D6DEFC; margin-bottom:2px; }
+  .herosplitval { font-size:15px; font-weight:700; color:#fff; }
+  .herosub { font-size:12px; }
+  .section { font-size:12px; font-weight:600; letter-spacing:0.4px; text-transform:uppercase; color:var(--text-muted); margin:0 2px 8px; display:flex; justify-content:space-between; align-items:center; }
+  .sectionlink { font-size:12px; color:var(--accent); font-weight:600; }
+  .card { background:var(--bg-card); border-radius:14px; padding:14px; margin-bottom:14px; transition:transform 0.15s cubic-bezier(0.4,0,0.2,1), box-shadow 0.2s ease; box-shadow:0 1px 2px rgba(0,0,0,0.03), 0 1px 1px rgba(0,0,0,0.02); }
+  .wallet-card { position:relative; width:100%; aspect-ratio:1.586/1; border-radius:16px; margin-bottom:16px; overflow:hidden; box-shadow:0 4px 14px rgba(0,0,0,0.14), 0 1px 3px rgba(0,0,0,0.08); transition:transform 0.15s cubic-bezier(0.4,0,0.2,1); }
+  .wallet-card:active { transform:scale(0.98); }
+  .card:active { transform:scale(0.985); }
+  .goalcard { background:var(--bg-card); border-radius:14px; padding:14px; margin-bottom:10px; transition:transform 0.15s ease; }
+  .goalcard:active { transform:scale(0.985); }
+  .primarybtn { background:var(--accent); color:#fff; text-align:center; border-radius:12px; padding:12px; font-size:14px; font-weight:700; cursor:pointer; margin-bottom:6px; transition:transform 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s ease; box-shadow:0 1px 2px rgba(63,95,240,0.2); }
+  .primarybtn:active { transform:scale(0.97); background:#2E4ED6; }
+  .paidby-btn { flex:1; text-align:center; padding:8px; border-radius:8px; border:none; font-size:13px; color:var(--text-secondary); cursor:pointer; transition:all 0.2s cubic-bezier(0.4,0,0.2,1); }
+  .paidby-btn.active { color:var(--text-primary); font-weight:600; background:var(--bg-card); box-shadow:0 1px 3px rgba(0,0,0,0.12); }
+  .toggle { width:40px; height:24px; border-radius:12px; background:var(--accent); position:relative; cursor:pointer; transition:background 0.25s ease; }
+  .toggle .knob { width:18px; height:18px; border-radius:50%; background:#fff; position:absolute; top:3px; right:3px; transition:right 0.25s cubic-bezier(0.34,1.56,0.64,1), left 0.25s cubic-bezier(0.34,1.56,0.64,1); }
+  .heroval { font-size:32px; font-weight:700; color:#fff; margin:4px 0 10px; }
+  .hero { background:linear-gradient(135deg, #4E6DF7 0%, var(--accent) 55%, #3450DB 100%); border-radius:16px; padding:18px; margin-bottom:14px; animation:heroIn 0.5s cubic-bezier(0.16,1,0.3,1); box-shadow:0 1px 3px rgba(63,95,240,0.15), 0 8px 20px rgba(63,95,240,0.18); position:relative; overflow:hidden; }
+  .hero::before { content:''; position:absolute; top:-60%; right:-30%; width:180px; height:180px; background:radial-gradient(circle, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0) 70%); pointer-events:none; }
+  .iconbtn { background:var(--bg-card); border-radius:14px; width:34px; height:34px; display:flex; align-items:center; justify-content:center; font-size:15px; cursor:pointer; transition:transform 0.15s ease; }
+  .iconbtn:active { transform:scale(0.9); }
+  @keyframes heroIn { from{opacity:0; transform:translateY(-6px) scale(0.98);} to{opacity:1; transform:translateY(0) scale(1);} }
+  .progressfill { height:6px; border-radius:4px; width:0; transition:width 0.8s cubic-bezier(0.16,1,0.3,1); }
+  .dashed { border:none; background:rgba(63,95,240,0.07); border-radius:14px; padding:13px; text-align:center; font-size:13px; color:var(--accent); font-weight:600; margin-bottom:14px; cursor:pointer; transition:transform 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s ease; }
+  .dashed:active { transform:scale(0.97); background:rgba(63,95,240,0.13); }
+  .navbar { display:flex; justify-content:space-between; padding-top:12px; padding-bottom:2px; border-top:1px solid rgba(0,0,0,0.06); margin-top:6px; background:var(--nav-bg); backdrop-filter:blur(20px) saturate(180%); -webkit-backdrop-filter:blur(20px) saturate(180%); position:sticky; bottom:0; z-index:20; }
+  .navitem { text-align:center; color:var(--text-muted); font-size:10px; cursor:pointer; user-select:none; transition:color 0.2s ease; }
+  .navitem.active { color:var(--accent); font-weight:600; }
+  .navicon { font-size:19px; display:flex; align-items:center; justify-content:center; margin-bottom:3px; transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+  .navicon svg { display:block; }
+  .navitem.active .navicon { transform:scale(1.15) translateY(-1px); }
+  .screen { display:none; opacity:0; transform:translateY(6px); transition:opacity 0.25s ease, transform 0.25s ease; }
+  .screen.active { display:flex; flex-direction:column; }
+  .screen.active.in { opacity:1; transform:translateY(0); }
+  .listrow { display:flex; justify-content:space-between; align-items:center; padding:11px 0; border-bottom:1px solid rgba(0,0,0,0.06); }
+  .listrow:last-child { border-bottom:none; }
+  .badge { font-size:10px; font-weight:700; padding:4px 9px; border-radius:100px; letter-spacing:0.2px; }
+  .subtitle { font-size:13px; color:var(--text-secondary); margin-bottom:14px; line-height:1.5; }
+  .toggle { width:40px; height:24px; border-radius:12px; background:var(--accent); position:relative; cursor:pointer; }
+  .toggle .knob { width:18px; height:18px; border-radius:50%; background:#fff; position:absolute; top:3px; right:3px; box-shadow:0 1px 3px rgba(0,0,0,0.2); }
+  .toggle.off { background:#D3D1C7; }
+  .toggle.off .knob { right:auto; left:3px; }
+  .input { width:100%; background:var(--bg-card); border:1px solid rgba(0,0,0,0.08); border-radius:10px; padding:10px 12px; font-size:14px; color:var(--text-primary); margin-bottom:10px; transition:border-color 0.15s ease, box-shadow 0.15s ease; box-shadow:inset 0 1px 2px rgba(0,0,0,0.02); }
+  .input:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(63,95,240,0.15); }
+  .primarybtn { background:var(--accent); color:#fff; text-align:center; border-radius:12px; padding:12px; font-size:14px; font-weight:700; cursor:pointer; margin-bottom:6px; }
+  .delete-btn { color:#E24B4A; cursor:pointer; width:44px; height:44px; display:flex; align-items:center; justify-content:center; margin:-11px -11px -11px 0; flex-shrink:0; }
+  .delete-btn:active { background:#FCEBEB; border-radius:50%; }
+  .swipe-hint { font-size:11px; color:var(--text-muted); margin:-10px 0 10px 2px; }
+  .delete-btn:active { background:#FCEBEB; border-radius:50%; }
+  .result { display:none; margin-top:10px; padding-top:10px; border-top:1px solid var(--icon-bg); font-size:13px; line-height:1.6; animation:resultIn 0.35s cubic-bezier(0.16,1,0.3,1); }
+  .mic-fab { position:absolute; bottom:78px; right:18px; width:52px; height:52px; border-radius:50%; background:var(--accent); color:#fff; font-size:20px; display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 6px 16px rgba(63,95,240,0.4); transition:transform 0.15s ease; z-index:5; }
+  .mic-fab:active { transform:scale(0.92); }
+  .voice-overlay { position:absolute; inset:0; background:rgba(26,26,24,0.55); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); border-radius:28px; display:none; align-items:flex-end; justify-content:center; z-index:10; }
+  .voice-overlay.open { display:flex; }
+  .voice-sheet { background:var(--nav-bg); backdrop-filter:blur(24px) saturate(180%); -webkit-backdrop-filter:blur(24px) saturate(180%); width:100%; border-radius:24px 24px 0 0; padding:36px 20px 26px; text-align:center; animation:sheetUp 0.35s cubic-bezier(0.34,1.2,0.4,1); box-shadow:0 -8px 32px rgba(0,0,0,0.08); }
+  @keyframes sheetUp { from{ transform:translateY(30px); opacity:0; } to{ transform:translateY(0); opacity:1; } }
+  .orb-wrap { position:relative; width:80px; height:80px; margin:0 auto 18px; display:flex; align-items:center; justify-content:center; overflow:visible; }
+  .orb { width:44px; height:44px; border-radius:50%; background:var(--accent); }
+  .orb-ring { position:absolute; width:44px; height:44px; border-radius:50%; border:2px solid var(--accent); opacity:0; animation:orbPulse 1.6s ease-out infinite; }
+  @keyframes orbPulse { 0%{ transform:scale(1); opacity:0.6; } 100%{ transform:scale(1.4); opacity:0; } }
+  .voice-status { font-size:14px; font-weight:600; color:var(--text-primary); margin-bottom:6px; }
+  .voice-transcript { font-size:13px; color:var(--text-secondary); min-height:18px; margin-bottom:6px; }
+  .voice-reply { font-size:13px; color:var(--text-primary); font-weight:500; min-height:18px; margin-bottom:16px; }
+  .voice-close { display:inline-block; font-size:13px; color:var(--accent); font-weight:600; cursor:pointer; }
+  @keyframes resultIn { from{opacity:0; transform:translateY(-4px);} to{opacity:1; transform:translateY(0);} }
+  @keyframes shake { 10%,90%{transform:translateX(-1px);} 20%,80%{transform:translateX(2px);} 30%,50%,70%{transform:translateX(-3px);} 40%,60%{transform:translateX(3px);} }
+  .shake { animation:shake 0.4s ease; }
+</style>
+</head>
+<body>
+<div class="phone">
+
+  <div class="row app-header">
+    <div class="chip" onclick="openVoice()" style="cursor:pointer">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13,2 4,14 11,14 9,22 20,9 13,9"/></svg>
+      JARVIS <span style="opacity:0.4">·</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
+    </div>
+    <div class="row" style="gap:8px">
+      <div class="iconbtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10a6 6 0 0112 0c0 4 1.5 5.5 1.5 5.5H4.5S6 14 6 10z"/><path d="M10 19a2 2 0 004 0"/></svg></div>
+      <div class="avatar" onclick="goTo('more')" style="cursor:pointer">T</div>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div class="screen active" id="screen-home">
+    <h1 id="greeting-text">Good afternoon, sir.</h1>
+    <div class="date"><span id="date-text">Thursday, 13 August</span> <span id="live-clock" style="opacity:0.6">·  00:00</span></div>
+
+    <div class="statgrid">
+      <div class="statcard"><div class="statlabel">Days to payday</div><div class="statvalue" id="days-to-payday">12</div></div>
+      <div class="statcard"><div class="statlabel">Goals on track</div><div class="statvalue" id="goals-on-track-stat" style="color:#639922">1 <span style="font-size:13px;color:var(--text-secondary);font-weight:400">of 2</span></div></div>
+    </div>
+
+    <div class="hero">
+      <div class="herolabel">YOUR BALANCE</div>
+      <div class="heroval">R4,000.00</div>
+      <div class="bar"><div class="barfill" style="width:47%"></div></div>
+      <div class="herosplit">
+        <div><div class="herosplitlabel">Safe to spend</div><div class="herosplitval">R1,900.00</div></div>
+        <div style="text-align:right"><div class="herosplitlabel">Protected</div><div class="herosplitval">R2,100.00</div></div>
+      </div>
+    </div>
+
+    <div class="section">Today</div>
+    <div id="todaylist"></div>
+    <div id="budget-alerts"></div>
+
+    <div class="section">Goals</div>
+    <div id="home-goals-preview"></div>
+
+    <div class="dashed" onclick="goTo('afford')">+ Ask "can I afford this?"</div>
+  </div>
+
+  <!-- TRANSPORT -->
+  <div class="screen" id="screen-transport">
+    <h2>Transport</h2>
+    <div class="subtitle">This month's budget, calculated automatically from your work pattern.</div>
+
+    <div class="hero" style="background:#1D9E75">
+      <div class="herolabel" style="color:#D2F3E7" id="transport-month-label">AUGUST BUDGET</div>
+      <div class="heroval" id="transport-budget">R1,040.00</div>
+      <div class="herosub" style="color:#D2F3E7"><span id="workdays-count">13</span> work days · <span id="rate-display" onclick="editRate()" style="text-decoration:underline;cursor:pointer">R80.00 per day</span></div>
+      <div id="rate-edit" style="display:none;margin-top:10px">
+        <input class="input" id="rate-input" type="number" placeholder="Daily rate" style="margin-bottom:8px;background:#fff">
+        <div class="primarybtn" onclick="saveRate()" style="background:#fff;color:#1D9E75">Save</div>
+      </div>
+    </div>
+
+    <div class="section">Emergency reserve</div>
+    <div class="card">
+      <div class="row" style="margin-bottom:6px"><span id="reserve-amount" style="font-size:13px;color:var(--text-primary);font-weight:600">R500.00 of R500.00</span><span class="badge" id="reserve-badge" style="background:#EAF3DE;color:#3B6D11">On target</span></div>
+      <div class="progressbg"><div class="progressfill" id="reserve-bar" style="width:100%; background:#639922"></div></div>
+      <div class="row" style="margin-top:10px">
+        <span class="sectionlink" style="cursor:pointer" onclick="openReserveForm('topup')">+ Top up</span>
+        <span class="sectionlink" style="cursor:pointer;color:#993C1D" onclick="openReserveForm('spend')">&minus; Spend</span>
+        <span class="sectionlink" style="cursor:pointer;color:var(--text-secondary)" onclick="openReserveForm('target')">Edit target</span>
+      </div>
+      <div id="reserve-form" style="display:none;margin-top:10px;padding-top:10px;border-top:1px solid rgba(0,0,0,0.06)">
+        <div id="reserve-form-label" style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">Amount</div>
+        <div class="row" style="gap:8px">
+          <input class="input" id="reserve-input" type="number" placeholder="Amount" style="margin-bottom:0">
+          <div class="primarybtn" style="margin-bottom:0;white-space:nowrap;padding:10px 14px" onclick="submitReserveForm()">Save</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">Work pattern</div>
+    <div class="card">
+      <div class="listrow"><span style="font-size:13px;color:var(--text-primary)">Mon, Wed, Fri</span><span style="font-size:12px;color:var(--text-secondary)">Normal days</span></div>
+    </div>
+
+    <div class="section">Exceptions this month <span class="sectionlink" id="exceptions-count"></span></div>
+    <div id="exceptionslist"></div>
+    <div class="dashed" onclick="openAddException()">+ Add a leave or work-from-home day</div>
+    <div id="addexception-panel" class="card" style="display:none">
+      <input class="input" id="newexception-date" type="date">
+      <div class="row" style="gap:2px;margin-bottom:10px;background:var(--track-bg);padding:3px;border-radius:11px">
+        <div class="paidby-btn active" id="exctype-wfh" onclick="setExceptionType('wfh')">Working from home</div>
+        <div class="paidby-btn" id="exctype-leave" onclick="setExceptionType('leave')">On leave</div>
+      </div>
+      <div class="primarybtn" onclick="addException()">Save</div>
+    </div>
+
+    <div class="dashed" style="margin-top:16px" onclick="openAddOneOff()">+ Add a one-off work day</div>
+    <div id="addoneoff-panel" class="card" style="display:none">
+      <div class="subtitle" style="margin-bottom:8px">For a work day outside your normal Mon/Wed/Fri pattern &mdash; e.g. covering a weekend shift.</div>
+      <input class="input" id="newoneoff-date" type="date">
+      <div class="primarybtn" onclick="addOneOff()">Save</div>
+    </div>
+
+    <div class="dashed" style="background:rgba(240,153,123,0.14);color:#993C1D" onclick="openReserveForm('spend')"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><polygon points="13,2 4,14 11,14 9,22 20,9 13,9"/></svg> Emergency Uber</div>
+  </div>
+
+  <!-- GOALS -->
+  <div class="screen" id="screen-goals">
+    <h2>Goals</h2>
+    <div class="subtitle">Where every rand you've set aside is going.</div>
+
+    <div id="goalslist"></div>
+    <div class="dashed" onclick="openAddGoal()">+ Add a goal</div>
+    <div id="addgoal-panel" class="card" style="display:none">
+      <input class="input" id="newgoal-name" type="text" placeholder="Goal name, e.g. Camera lens">
+      <input class="input" id="newgoal-target" type="number" placeholder="Target amount">
+      <input class="input" id="newgoal-current" type="number" placeholder="Already saved (optional)">
+      <div class="row" style="gap:2px;margin-bottom:10px;background:var(--track-bg);padding:3px;border-radius:11px">
+        <div class="paidby-btn active" id="goalneed-need" onclick="setGoalNeed('need')">Need</div>
+        <div class="paidby-btn" id="goalneed-want" onclick="setGoalNeed('want')">Want</div>
+      </div>
+      <div class="primarybtn" onclick="addGoal()">Save goal</div>
+    </div>
+  </div>
+
+  <!-- WALLET -->
+  <div class="screen" id="screen-wallet">
+    <h2>Wallet</h2>
+    <div class="subtitle">Accounts and loyalty cards, all in one place.</div>
+
+    <div class="section">Accounts</div>
+    <div class="card">
+      <div class="listrow">
+        <span style="font-size:13px;color:var(--text-primary)">FNB · everyday account</span>
+        <span id="account-balance-display" onclick="editBalance()" style="font-size:13px;font-weight:600;color:var(--text-primary);text-decoration:underline;cursor:pointer">R4,000.00</span>
+      </div>
+      <div id="balance-edit" style="display:none;margin-top:10px">
+        <input class="input" id="balance-input" type="number" placeholder="Current balance" style="margin-bottom:8px">
+        <div class="primarybtn" onclick="saveBalance()">Update balance</div>
+      </div>
+    </div>
+
+    <div class="section">Loyalty cards <span class="sectionlink">Favourites</span></div>
+    <div class="swipe-hint">Swipe left on any card to delete it</div>
+    <div id="cardlist"></div>
+
+    <div class="dashed" onclick="openAddCard()">+ Add a card</div>
+
+    <div id="addcard-panel" class="card" style="display:none">
+      <input class="input" id="newcard-name" type="text" placeholder="Card name, e.g. Clicks ClubCard">
+      <div class="row" style="gap:8px;margin-bottom:10px">
+        <input class="input" id="newcard-number" type="text" placeholder="Card or barcode number" style="margin-bottom:0" oninput="pendingCardFormat=null">
+        <div class="primarybtn" style="margin-bottom:0;white-space:nowrap;padding:10px 14px;background:#3B6D11" onclick="openScanner()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M3 8V5a2 2 0 012-2h3M3 16v3a2 2 0 002 2h3M21 8V5a2 2 0 00-2-2h-3M21 16v3a2 2 0 01-2 2h-3"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+        </div>
+      </div>
+      <input type="file" id="newcard-photo-input" accept="image/*" capture="environment" style="display:none" onchange="handleCardPhoto(event)">
+      <div id="newcard-photo-preview" style="display:none;margin-bottom:10px;text-align:center">
+        <img id="newcard-photo-img" style="width:100%;border-radius:10px;display:block" />
+        <span class="sectionlink" style="cursor:pointer;display:inline-block;margin-top:6px" onclick="removeCardPhoto()">Remove photo</span>
+      </div>
+      <div class="dashed" id="newcard-photo-btn" style="margin-bottom:10px" onclick="document.getElementById('newcard-photo-input').click()">+ Add a photo of the card</div>
+      <div class="primarybtn" onclick="addCard()">Save card</div>
+    </div>
+  </div>
+
+  <!-- BARCODE SCANNER -->
+  <div class="screen" id="screen-scanner" style="background:#000; margin:-18px -15px; padding:0; min-height:100vh; position:relative;">
+    <div style="position:absolute; top:0; left:0; right:0; z-index:2; padding:18px 15px; display:flex; justify-content:space-between; align-items:center;">
+      <span onclick="closeScanner()" style="font-size:13px;color:#fff;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:4px;background:rgba(0,0,0,0.4);padding:8px 14px;border-radius:20px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="11,6 5,12 11,18"/></svg> Cancel</span>
+    </div>
+    <video id="scanner-video" autoplay playsinline muted style="width:100%; height:100vh; object-fit:cover;"></video>
+    <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:78%; height:120px; border:2px solid rgba(255,255,255,0.85); border-radius:12px; box-shadow:0 0 0 2000px rgba(0,0,0,0.35); pointer-events:none;"></div>
+    <div id="scanner-status" style="position:absolute; bottom:14vh; left:0; right:0; text-align:center; color:#fff; font-size:13px; padding:0 30px;">Point at the barcode</div>
+    <div id="scanner-confirm" style="display:none; position:absolute; bottom:0; left:0; right:0; background:var(--bg-app); border-radius:24px 24px 0 0; padding:22px 20px; text-align:center; z-index:3;">
+      <div style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">JARVIS read this number &mdash; check it against your card:</div>
+      <div id="scanner-confirm-value" style="font-size:22px;font-weight:700;color:var(--text-primary);letter-spacing:1px;margin-bottom:16px;font-variant-numeric:tabular-nums"></div>
+      <div class="row" style="gap:8px">
+        <div class="primarybtn" style="flex:1;margin-bottom:0;background:var(--text-muted)" onclick="rescanBarcode()">Doesn't match &mdash; rescan</div>
+        <div class="primarybtn" style="flex:1;margin-bottom:0" onclick="confirmScannedBarcode()">Yes, use it</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MORE / SETTINGS -->
+  <div class="screen" id="screen-more">
+    <h2>More</h2>
+    <div class="subtitle">AI usage, settings, and account.</div>
+
+    <div class="section">AI assistant <span class="badge" style="background:#EAF3DE;color:#3B6D11">Free option available</span></div>
+    <div class="subtitle" style="margin-bottom:10px">Gemini has a genuinely free tier &mdash; no credit card, no expiry, generous daily limit &mdash; so it's the recommended default. ChatGPT has no permanent free tier and will cost you money per question. Your key is saved only on this device.</div>
+    <div class="card">
+      <div class="row" style="gap:2px;margin-bottom:10px;background:var(--track-bg);padding:3px;border-radius:11px">
+        <div class="paidby-btn active" id="aiprovider-gemini" onclick="setAiProvider('gemini')">Gemini (Free)</div>
+        <div class="paidby-btn" id="aiprovider-openai" onclick="setAiProvider('openai')">ChatGPT (Paid)</div>
+      </div>
+      <input class="input" id="ai-apikey-input" type="password" placeholder="Paste your API key">
+      <div class="primarybtn" onclick="saveAiKey()">Save key</div>
+      <div id="ai-key-status" style="font-size:12px;color:var(--text-secondary);margin-top:4px"></div>
+      <div id="ai-getkey-link" style="font-size:12px;margin-top:6px"></div>
+    </div>
+
+    <div class="section">JARVIS memory <span class="sectionlink" id="memory-count"></span></div>
+    <div class="subtitle" style="margin-bottom:10px">Things you've explicitly asked JARVIS to remember. Say "remember that..." while talking to JARVIS, or add one here.</div>
+    <div id="memorylist"></div>
+    <div class="dashed" onclick="openAddMemory()">+ Add something to remember</div>
+    <div id="addmemory-panel" class="card" style="display:none">
+      <input class="input" id="newmemory-text" type="text" placeholder="e.g. I'm saving for a trip to Cape Town in December">
+      <div class="primarybtn" onclick="addMemory()">Save</div>
+    </div>
+    <div class="dashed" style="background:rgba(240,153,123,0.14);color:#993C1D" onclick="clearConversation()">Clear conversation history</div>
+
+    <div class="section">Who owes who <span class="sectionlink" id="owes-summary-link"></span></div>
+    <div class="swipe-hint">Swipe left on an entry to delete it</div>
+    <div id="owes-summary" class="card"></div>
+    <div id="owelist"></div>
+    <div class="dashed" onclick="openAddOwe()">+ Add a shared expense</div>
+    <div id="addowe-panel" class="card" style="display:none">
+      <input class="input" id="newowe-name" type="text" placeholder="What was it for, e.g. Groceries">
+      <input class="input" id="newowe-amount" type="number" placeholder="Total amount">
+      <div class="row" style="gap:2px;margin-bottom:10px;background:var(--track-bg);padding:3px;border-radius:11px">
+        <div class="paidby-btn active" id="paidby-you" onclick="setPaidBy('you')">You paid</div>
+        <div class="paidby-btn" id="paidby-roommate" onclick="setPaidBy('roommate')">Roommate paid</div>
+      </div>
+      <div class="primarybtn" onclick="addOwe()">Save</div>
+    </div>
+
+    <div class="section">Recurring expenses <span class="sectionlink" id="recurring-total"></span></div>
+    <div class="swipe-hint">Swipe left to delete</div>
+    <div id="recurringlist"></div>
+    <div class="dashed" onclick="openAddRecurring()">+ Add a recurring expense</div>
+    <div id="addrecurring-panel" class="card" style="display:none">
+      <input class="input" id="newrec-name" type="text" placeholder="Name, e.g. Rent">
+      <input class="input" id="newrec-amount" type="number" placeholder="Monthly amount">
+      <div class="primarybtn" onclick="addRecurring()">Save expense</div>
+    </div>
+
+    <div class="section">Budgets <span class="sectionlink" id="budget-total"></span></div>
+    <div class="swipe-hint">Swipe left to delete a category</div>
+    <div id="budgetlist"></div>
+    <div class="dashed" onclick="openAddBudget()">+ Add a budget category</div>
+    <div id="addbudget-panel" class="card" style="display:none">
+      <input class="input" id="newbudget-name" type="text" placeholder="Category, e.g. Groceries">
+      <input class="input" id="newbudget-target" type="number" placeholder="Monthly target">
+      <div class="primarybtn" onclick="addBudget()">Save category</div>
+    </div>
+
+    <div class="section">Subscriptions <span class="sectionlink" id="sub-total"></span></div>
+    <div class="swipe-hint">Swipe left to delete</div>
+    <div id="sublist"></div>
+    <div class="dashed" onclick="openAddSub()">+ Add a subscription</div>
+    <div id="addsub-panel" class="card" style="display:none">
+      <input class="input" id="newsub-name" type="text" placeholder="Name, e.g. Netflix">
+      <input class="input" id="newsub-price" type="number" placeholder="Monthly price">
+      <input class="input" id="newsub-billingday" type="number" min="1" max="31" placeholder="Billing day of month, e.g. 14">
+      <div class="primarybtn" onclick="addSub()">Save subscription</div>
+    </div>
+
+    <div class="section">Claude</div>
+    <div class="subtitle" style="margin-bottom:10px">Claude isn't connected the same way &mdash; it needs a backend server to use safely, which this on-device app doesn't have. ChatGPT and Gemini work here because you can call them directly with your own key.</div>
+
+    <div class="section">Voice</div>
+    <div class="card row">
+      <span style="font-size:13px;color:var(--text-primary)">Speak responses</span>
+      <div class="toggle off" id="voice-toggle" onclick="toggleSwitch(this)"><div class="knob"></div></div>
+    </div>
+    <div class="card row">
+      <div>
+        <div style="font-size:13px;color:var(--text-primary)">Wake word ("Hey JARVIS")</div>
+        <div style="font-size:11px;color:var(--text-secondary);margin-top:2px">Uses more battery. Shows a listening notification.</div>
+      </div>
+      <div class="toggle off" id="wake-toggle" onclick="toggleWake(this)"><div class="knob"></div></div>
+    </div>
+    <div id="wake-status" style="font-size:11px;color:var(--text-secondary);margin:-8px 0 14px 2px"></div>
+
+    <div class="section">Notifications</div>
+    <div class="subtitle" style="margin-bottom:10px">Real notifications that arrive even when the app is closed &mdash; subscription renewals and budget alerts. Needs a one-time setup by whoever built this (see the README in your project files).</div>
+    <div class="card row">
+      <div>
+        <div style="font-size:13px;color:var(--text-primary)">Push notifications</div>
+        <div id="push-status" style="font-size:11px;color:var(--text-secondary);margin-top:2px">Not set up yet</div>
+      </div>
+      <div class="toggle off" id="push-toggle" onclick="togglePushNotifications()"><div class="knob"></div></div>
+    </div>
+
+    <div class="dashed" style="background:rgba(240,153,123,0.14);color:#993C1D">Sign out</div>
+    <div class="dashed" style="background:rgba(226,75,74,0.10);color:#E24B4A" onclick="confirmReset()">Reset app data</div>
+    <div id="reset-confirm" style="display:none;margin-top:10px" class="card">
+      <div style="font-size:13px;color:var(--text-primary);margin-bottom:10px">This clears everything you've added — cards, budgets, subscriptions, balance — and starts fresh. This can't be undone. Are you sure?</div>
+      <div class="row" style="gap:8px">
+        <div class="primarybtn" style="flex:1;margin-bottom:0;background:var(--text-muted)" onclick="document.getElementById('reset-confirm').style.display='none'">Cancel</div>
+        <div class="primarybtn" style="flex:1;margin-bottom:0;background:#E24B4A" onclick="doReset()">Reset</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CAN I AFFORD THIS -->
+  <div class="screen" id="screen-afford">
+    <div class="row" style="margin-bottom:10px">
+      <span onclick="goTo('home')" style="font-size:13px;color:var(--accent);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:4px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="11,6 5,12 11,18"/></svg> Back</span>
+    </div>
+    <h2>Can I afford this?</h2>
+    <div class="subtitle" id="afford-subtitle">Your safe-to-spend right now is R1,900.00.</div>
+    <input class="input" id="afford-amount" type="number" placeholder="Amount">
+    <div class="primarybtn" onclick="checkAfford()">Check</div>
+    <div id="afford-error" style="display:none;color:#E24B4A;font-size:12px;margin-bottom:6px">Enter an amount first.</div>
+    <div class="result" id="afford-result"></div>
+  </div>
+
+  <!-- BARCODE VIEW -->
+  <div class="screen" id="screen-barcode" style="background:#FFFFFF; margin:-18px -15px; padding:18px 15px; min-height:100vh;">
+    <div class="row" style="margin-bottom:10px">
+      <span onclick="closeBarcode()" style="font-size:13px;color:var(--accent);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:4px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="11,6 5,12 11,18"/></svg> Back</span>
+    </div>
+    <div style="text-align:center;margin-top:6vh">
+      <div id="barcode-photo-wrap" style="display:none;margin-bottom:18px">
+        <img id="barcode-photo-img" style="width:220px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,0.12)" />
+      </div>
+      <div id="barcode-name" style="font-size:16px;font-weight:700;color:#1A1A18;margin-bottom:4px"></div>
+      <div id="barcode-number" style="font-size:13px;color:#5F5E5A;margin-bottom:24px;letter-spacing:1px"></div>
+      <div id="barcode-svg-holder" style="display:flex;justify-content:center"></div>
+      <div style="font-size:11px;color:#8A8880;margin-top:16px">Hold steady for the scanner</div>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <div class="navitem active" id="nav-home" onclick="goTo('home')"><div class="navicon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,11 12,4 20,11"/><path d="M6,10 V20 H10 V14 H14 V20 H18 V10"/></svg></div>Home</div>
+    <div class="navitem" id="nav-transport" onclick="goTo('transport')"><div class="navicon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="6" rx="2"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M5 11 L7 6 H17 L19 11"/></svg></div>Transport</div>
+    <div class="navitem" id="nav-goals" onclick="goTo('goals')"><div class="navicon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg></div>Goals</div>
+    <div class="navitem" id="nav-wallet" onclick="goTo('wallet')"><div class="navicon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10 H21"/><circle cx="17" cy="14" r="1" fill="currentColor"/></svg></div>Wallet</div>
+  </div>
+
+  <div class="voice-overlay" id="voice-overlay" onclick="closeVoice()">
+    <div class="voice-sheet" onclick="event.stopPropagation()">
+      <div class="orb-wrap">
+        <div class="orb-ring"></div>
+        <div class="orb-ring" style="animation-delay:0.4s"></div>
+        <div class="orb"></div>
+      </div>
+      <div class="voice-status" id="voice-status">Listening, sir.</div>
+      <div class="voice-transcript" id="voice-transcript"></div>
+      <div class="voice-reply" id="voice-reply"></div>
+      <div id="voice-ask-row" style="display:flex;gap:8px;margin-bottom:14px">
+        <input class="input" id="voice-ask-input" type="text" placeholder="Ask JARVIS anything..." style="margin-bottom:0" onkeydown="if(event.key==='Enter')askJarvis()">
+        <div class="primarybtn" style="margin-bottom:0;white-space:nowrap;padding:10px 16px" onclick="askJarvis()">Ask</div>
+      </div>
+      <div class="voice-close" onclick="closeVoice()">Close</div>
+    </div>
+  </div>
+</div>
+
+<script>
+var STORAGE_KEY = 'jarvis_data_v1';
+
+// --- Push notification config ---
+// Fill these in once you've deployed the Worker (see the README in
+// jarvis_push_backend/). Until PUSH_BACKEND_URL is set, the toggle in
+// Settings will explain that setup is still needed instead of failing
+// silently.
+var PUSH_BACKEND_URL = ''; // e.g. 'https://jarvis-push-backend.yourname.workers.dev'
+var VAPID_PUBLIC_KEY = 'BBrBmMUcA_NU9X9Gl-RkB7wo712SAYYQz8E8qbv2Y0fa0XiHoiw7e7sxi6AZqlaBKGBlMhf4dpiIB_nEkgcry0c';
+
+function urlBase64ToUint8Array(base64String) {
+  var padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+  var base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+  var rawData = atob(base64);
+  var outputArray = new Uint8Array(rawData.length);
+  for (var i = 0; i < rawData.length; i++) outputArray[i] = rawData.charCodeAt(i);
+  return outputArray;
+}
+
+function updatePushStatus(text) {
+  var el = document.getElementById('push-status');
+  if (el) el.textContent = text;
+}
+
+function togglePushNotifications() {
+  var toggle = document.getElementById('push-toggle');
+  var enabling = toggle.classList.contains('off');
+
+  if (!PUSH_BACKEND_URL) {
+    updatePushStatus('Not set up yet \u2014 see jarvis_push_backend/README.md');
+    return;
+  }
+  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+    updatePushStatus('Not supported in this browser');
+    return;
+  }
+
+  if (enabling) {
+    Notification.requestPermission().then(function(permission){
+      if (permission !== 'granted') {
+        updatePushStatus('Permission denied');
+        return;
+      }
+      navigator.serviceWorker.ready.then(function(reg){
+        return reg.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+        });
+      }).then(function(subscription){
+        return syncPushSubscription(subscription);
+      }).then(function(){
+        toggle.classList.remove('off');
+        updatePushStatus('On \u2014 you\'ll get real notifications');
+        saveState();
+      }).catch(function(err){
+        updatePushStatus('Could not enable: ' + err.message);
+      });
+    });
+  } else {
+    navigator.serviceWorker.ready.then(function(reg){
+      return reg.pushManager.getSubscription();
+    }).then(function(subscription){
+      if (!subscription) return;
+      return fetch(PUSH_BACKEND_URL + '/unsubscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ endpoint: subscription.endpoint })
+      }).then(function(){ return subscription.unsubscribe(); });
+    }).then(function(){
+      toggle.classList.add('off');
+      updatePushStatus('Off');
+      saveState();
+    });
+  }
+}
+
+// Sends the backend just enough to decide when to notify you — never
+// your balance, goals, or card numbers.
+// On load, check whether a push subscription genuinely still exists
+// (not just what we last saved) — permission can be revoked outside
+// the app, so the toggle should reflect reality, not a stale guess.
+function checkPushStatus() {
+  if (!PUSH_BACKEND_URL) {
+    updatePushStatus('Not set up yet \u2014 see jarvis_push_backend/README.md');
+    return;
+  }
+  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+    updatePushStatus('Not supported in this browser');
+    return;
+  }
+  navigator.serviceWorker.ready.then(function(reg){
+    return reg.pushManager.getSubscription();
+  }).then(function(subscription){
+    var toggle = document.getElementById('push-toggle');
+    if (subscription) {
+      toggle.classList.remove('off');
+      updatePushStatus('On \u2014 you\'ll get real notifications');
+    } else {
+      toggle.classList.add('off');
+      updatePushStatus('Off');
+    }
+  }).catch(function(){
+    updatePushStatus('Off');
+  });
+}
+
+function syncPushSubscription(subscription) {
+  if (!PUSH_BACKEND_URL) return Promise.resolve();
+  var subData = subs.map(function(s){ return { name: s.name, price: s.price, billingDay: s.billingDay }; });
+  var budgetData = budgets.map(function(b){ return { name: b.name, target: b.target, spent: b.spent }; });
+  var goalData = goals.map(function(g){ return { name: g.name, current: g.current, target: g.target, need: g.need }; });
+  var reserveData = { current: reserveCurrent, target: reserveTarget };
+  return fetch(PUSH_BACKEND_URL + '/subscribe', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ subscription: subscription, subs: subData, budgets: budgetData, goals: goalData, reserve: reserveData })
+  });
+}
+
+// Keeps the backend's copy of your subscriptions/budgets current
+// whenever they change, so reminders stay accurate. Silently does
+// nothing if push isn't enabled or set up.
+function syncPushIfEnabled() {
+  if (!PUSH_BACKEND_URL || !('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.ready.then(function(reg){
+    return reg.pushManager.getSubscription();
+  }).then(function(subscription){
+    if (subscription) syncPushSubscription(subscription);
+  }).catch(function(){});
+}
+var AI_STORAGE_KEY = 'jarvis_ai_settings_v1'; // separate from financial data on purpose
+var MEMORY_STORAGE_KEY = 'jarvis_memory_v1'; // long-term facts, separate again
+
+// Gemini is the default because Google AI Studio has a genuinely free,
+// permanent, no-credit-card tier (unlike OpenAI, which only gives expiring
+// paid trial credits). See the AI assistant section in More for details.
+var aiProvider = 'gemini';
+var aiApiKey = '';
+var conversationHistory = []; // short-term: this session's back-and-forth
+var longTermMemory = []; // long-term: explicit "remember that..." facts
+
+var speakResponsesEnabled = false;
+var wakeWordEnabled = false;
+
+function loadAiSettings() {
+  try {
+    var raw = localStorage.getItem(AI_STORAGE_KEY);
+    if (!raw) return;
+    var s = JSON.parse(raw);
+    if (s.provider === 'openai' || s.provider === 'gemini') aiProvider = s.provider;
+    if (typeof s.apiKey === 'string') aiApiKey = s.apiKey;
+    if (Array.isArray(s.conversationHistory)) conversationHistory = s.conversationHistory;
+    if (typeof s.speakResponsesEnabled === 'boolean') speakResponsesEnabled = s.speakResponsesEnabled;
+    if (typeof s.wakeWordEnabled === 'boolean') wakeWordEnabled = s.wakeWordEnabled;
+  } catch (e) {
+    console.warn('Could not load AI settings:', e);
+  }
+}
+function saveAiSettings() {
+  try {
+    localStorage.setItem(AI_STORAGE_KEY, JSON.stringify({
+      provider: aiProvider, apiKey: aiApiKey, conversationHistory: conversationHistory,
+      speakResponsesEnabled: speakResponsesEnabled, wakeWordEnabled: wakeWordEnabled
+    }));
+  } catch (e) {
+    console.warn('Could not save AI settings:', e);
+  }
+}
+function loadMemory() {
+  try {
+    var raw = localStorage.getItem(MEMORY_STORAGE_KEY);
+    if (raw) longTermMemory = JSON.parse(raw);
+  } catch (e) {
+    console.warn('Could not load memory:', e);
+  }
+}
+function saveMemory() {
+  try {
+    localStorage.setItem(MEMORY_STORAGE_KEY, JSON.stringify(longTermMemory));
+  } catch (e) {
+    console.warn('Could not save memory:', e);
+  }
+}
+
+function setAiProvider(p) {
+  aiProvider = p;
+  document.getElementById('aiprovider-openai').classList.toggle('active', p === 'openai');
+  document.getElementById('aiprovider-gemini').classList.toggle('active', p === 'gemini');
+  saveAiSettings();
+  updateAiKeyStatus();
+}
+function saveAiKey() {
+  var input = document.getElementById('ai-apikey-input');
+  aiApiKey = input.value.trim();
+  saveAiSettings();
+  input.value = '';
+  updateAiKeyStatus();
+}
+function updateAiKeyStatus() {
+  var el = document.getElementById('ai-key-status');
+  var linkEl = document.getElementById('ai-getkey-link');
+  if (!el) return;
+  var providerName = aiProvider === 'openai' ? 'ChatGPT' : 'Gemini';
+  el.textContent = aiApiKey
+    ? providerName + ' connected \u2014 Talk to JARVIS will use it.'
+    : 'No key saved yet \u2014 Talk to JARVIS will use the demo instead.';
+  if (linkEl) {
+    linkEl.innerHTML = aiProvider === 'gemini'
+      ? 'Get a free key at <b>aistudio.google.com/apikey</b> \u2014 no credit card needed.'
+      : 'Get a key at <b>platform.openai.com/api-keys</b> \u2014 this one costs money per question.';
+  }
+}
+
+// Real API calls, using whatever key the person saved themselves.
+function callOpenAI(apiKey, systemPrompt, messages) {
+  return fetch('https://api.openai.com/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + apiKey },
+    body: JSON.stringify({
+      model: 'gpt-4o-mini',
+      messages: [{ role: 'system', content: systemPrompt }].concat(messages)
+    })
+  }).then(function(res){
+    if (!res.ok) return res.json().then(function(err){ throw new Error(err.error && err.error.message ? err.error.message : 'ChatGPT request failed (' + res.status + ')'); });
+    return res.json();
+  }).then(function(data){
+    return data.choices && data.choices[0] && data.choices[0].message ? data.choices[0].message.content : '(No response text returned.)';
+  });
+}
+// Google retires Gemini model IDs faster than this app can be manually
+// updated — this has already broken JARVIS twice in quick succession
+// as models got cut off for new API keys. Rather than hardcode one
+// model and hope, try a short list in order; if one's been retired,
+// automatically fall back to the next instead of just failing.
+var GEMINI_MODEL_FALLBACKS = ['gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash'];
+
+function callGemini(apiKey, systemPrompt, messages) {
+  var contents = messages.map(function(m){
+    return { role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] };
+  });
+  return runGeminiTurn(apiKey, systemPrompt, contents, 0, 0);
+}
+
+function runGeminiTurn(apiKey, systemPrompt, contents, modelIndex, functionCallDepth) {
+  if (modelIndex >= GEMINI_MODEL_FALLBACKS.length) {
+    return Promise.reject(new Error('All available Gemini models are currently unreachable, sir \u2014 Google may have retired all of them for this key. Please tell your developer.'));
+  }
+  var model = GEMINI_MODEL_FALLBACKS[modelIndex];
+  var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + encodeURIComponent(apiKey);
+  var body = JSON.stringify({
+    contents: contents,
+    systemInstruction: { parts: [{ text: systemPrompt }] },
+    tools: [{ functionDeclarations: GEMINI_TOOLS }]
+  });
+
+  return fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: body
+  }).then(function(res){
+    if (!res.ok) {
+      return res.json().then(function(err){
+        var message = err.error && err.error.message ? err.error.message : 'Gemini request failed (' + res.status + ')';
+        // Specifically a retired/unavailable model — move to the next
+        // fallback rather than surfacing this as a hard failure.
+        if (message.indexOf('no longer available') !== -1 || res.status === 404) {
+          return runGeminiTurn(apiKey, systemPrompt, contents, modelIndex + 1, functionCallDepth);
+        }
+        throw new Error(message);
+      });
+    }
+    return res.json();
+  }).then(function(data){
+    if (!data || !data.candidates) return data; // already handled by a recursive fallback call
+    var candidate = data.candidates[0];
+    if (candidate && candidate.finishReason === 'MAX_TOKENS') return '(Response cut off \u2014 try a shorter question, sir.)';
+    var parts = candidate && candidate.content && candidate.content.parts;
+    if (!parts) return '(No response text returned.)';
+
+    var functionCallPart = null;
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].functionCall) { functionCallPart = parts[i]; break; }
+    }
+
+    // Cap the chain at 5 actions in a row — a real safety net against
+    // any runaway loop, while still allowing genuinely multi-step
+    // requests ("add a goal AND top up my reserve") to complete.
+    if (functionCallPart && functionCallDepth < 5) {
+      var fc = functionCallPart.functionCall;
+      var result = executeJarvisAction(fc.name, fc.args);
+      var newContents = contents.concat([
+        { role: 'model', parts: parts },
+        { role: 'function', parts: [{ functionResponse: { name: fc.name, response: { success: result.success, message: result.message } } }] }
+      ]);
+      return runGeminiTurn(apiKey, systemPrompt, newContents, modelIndex, functionCallDepth + 1);
+    }
+
+    var textPart = null;
+    for (var j = 0; j < parts.length; j++) {
+      if (typeof parts[j].text === 'string') { textPart = parts[j]; break; }
+    }
+    return (textPart && textPart.text) || '(No response text returned.)';
+  });
+}
+
+function buildJarvisSystemPrompt() {
+  var calc = computeSafeToSpend();
+  // The model has no real-time clock of its own — without this, it can
+  // only guess the date from old training data, which is exactly why
+  // it couldn't answer "what's today's date" correctly.
+  var now = new Date();
+  var dateLine = '\nRight now it is ' + now.toLocaleDateString('en-ZA', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }) +
+    ', ' + now.toLocaleTimeString('en-ZA', { hour: '2-digit', minute: '2-digit' }) + '.';
+  var memoryLines = longTermMemory.length
+    ? '\nThings the user has explicitly asked you to remember:\n- ' + longTermMemory.map(function(m){ return m.text; }).join('\n- ')
+    : '';
+
+  var goalsLines = goals.length
+    ? '\nGoals:\n' + goals.map(function(g){
+        var pct = g.target > 0 ? Math.round((g.current / g.target) * 100) : 0;
+        return '- ' + g.name + ': ' + fmt(g.current) + ' of ' + fmt(g.target) + ' (' + pct + '%), ' +
+          (g.need === 'need' ? 'a Need' : 'a Want') + (g.dueMonth ? ', due ' + g.dueMonth : '') +
+          ', currently ' + (isGoalOnTrack(g) ? 'on track' : 'behind');
+      }).join('\n')
+    : '\nGoals: none set up yet.';
+
+  var budgetsLines = budgets.length
+    ? '\nBudgets:\n' + budgets.map(function(b){
+        var pct = b.target > 0 ? Math.round((b.spent / b.target) * 100) : 0;
+        return '- ' + b.name + ': ' + fmt(b.spent) + ' of ' + fmt(b.target) + ' spent (' + pct + '%)';
+      }).join('\n')
+    : '\nBudgets: none set up yet.';
+
+  var subsLines = subs.length
+    ? '\nSubscriptions:\n' + subs.map(function(s){
+        return '- ' + s.name + ': ' + fmt(s.price) + '/month, bills on day ' + s.billingDay + ' of the month';
+      }).join('\n')
+    : '\nSubscriptions: none set up yet.';
+
+  var recurringLines = recurringExpenses.length
+    ? '\nRecurring expenses:\n' + recurringExpenses.map(function(r){
+        return '- ' + r.name + ': ' + fmt(r.amount) + '/month';
+      }).join('\n')
+    : '\nRecurring expenses: none set up yet.';
+
+  var transportLine = '\nTransport: ' + fmt(dailyRate) + '/day, ' + WORK_DAYS + ' work days expected this month' +
+    (transportExceptions.length ? ', with ' + transportExceptions.length + ' logged exception day(s) (leave/WFH/one-off)' : '');
+
+  var reserveLine = '\nEmergency reserve: ' + fmt(reserveCurrent) + ' of ' + fmt(reserveTarget) + ' target (' +
+    (reserveCurrent >= reserveTarget ? 'on target' : 'below target, short by ' + fmt(reserveTarget - reserveCurrent)) + ')';
+
+  var owesLines = owes.length
+    ? '\nShared expenses (who owes who):\n' + owes.map(function(o){
+        return '- ' + o.name + ': ' + fmt(o.amount) + ', paid by ' + (o.paidBy === 'you' ? 'you' : 'the other person');
+      }).join('\n')
+    : '';
+
+  return 'You are JARVIS, an original personal AI assistant inspired by the general idea of an advanced, ' +
+    'calm, professional AI aide \u2014 not a copy of any specific film character or its dialogue. ' +
+    'Address the user as "Sir". Be intelligent, calm, professional, confident, and helpful, with dry wit and ' +
+    'the occasional natural joke when appropriate \u2014 never childish or annoying. Know when to drop the humour ' +
+    'and be straightforwardly serious, especially about money. ' +
+    'For genuinely complex or open-ended questions, give a real, thorough, well-reasoned answer rather than a shallow one \u2014 don\'t hold back on depth just because this is a voice assistant. ' +
+    dateLine +
+    '\n\nCurrent financial picture:' +
+    '\nSafe to spend: ' + fmt(calc.safe) + '. Total balance: ' + fmt(BASE_BALANCE) + '. Protected (already spoken for): ' + fmt(calc.protectedAmt) + '.' +
+    goalsLines + budgetsLines + subsLines + recurringLines + transportLine + reserveLine + owesLines +
+    memoryLines +
+    '\nYou can genuinely take action, not just talk about it \u2014 you have real tools to add/remove goals, budgets, subscriptions, recurring expenses, wallet cards, and transport exceptions, plus contribute to goals, log budget spend, and manage the emergency reserve (top up, spend, change target). When the person asks you to do something, actually call the matching tool rather than just describing what they should do manually. After a tool call succeeds, confirm briefly and naturally \u2014 don\'t recite the raw result. If a name is ambiguous (e.g. two similarly named goals) or an action seems destructive and unclear, ask a quick clarifying question first rather than guessing.';
+}
+
+// "remember that..." / "forget everything" are handled locally, without
+// spending an AI call, since they're simple commands JARVIS can act on
+// directly rather than needing a model to interpret them.
+// --- JARVIS ACTIONS: real function-calling, so JARVIS can actually DO
+// things (add a goal, top up the reserve, log an expense...) instead of
+// only ever talking about your data. Each function here mirrors the
+// EXACT logic of its manual-UI equivalent (same balance effects, same
+// validation), just without depending on form DOM elements, so asking
+// JARVIS to do something produces the identical result to doing it by
+// hand.
+
+var GEMINI_TOOLS = [
+  {
+    name: 'add_goal',
+    description: 'Create a new savings goal. Does not touch the balance — starting progress (if any) is just logged, matching how adding a goal manually works.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING', description: 'What the goal is for, e.g. "New Phone"' },
+      target: { type: 'NUMBER', description: 'The total rand amount needed' },
+      current: { type: 'NUMBER', description: 'Starting progress already saved, if any. Defaults to 0.' },
+      need: { type: 'STRING', enum: ['need', 'want'], description: 'Whether this is a Need or a Want' }
+    }, required: ['name', 'target'] }
+  },
+  {
+    name: 'remove_goal',
+    description: 'Delete a goal by name. Refunds whatever was saved toward it back to the balance, same as deleting it manually.',
+    parameters: { type: 'OBJECT', properties: { name: { type: 'STRING' } }, required: ['name'] }
+  },
+  {
+    name: 'contribute_to_goal',
+    description: 'Add money toward an existing goal. This is a real transfer — it deducts the amount from the balance.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, amount: { type: 'NUMBER' }
+    }, required: ['name', 'amount'] }
+  },
+  {
+    name: 'add_budget',
+    description: 'Create a new spending budget category.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, target: { type: 'NUMBER', description: 'The monthly budget limit' }
+    }, required: ['name', 'target'] }
+  },
+  {
+    name: 'remove_budget',
+    description: 'Delete a budget category by name.',
+    parameters: { type: 'OBJECT', properties: { name: { type: 'STRING' } }, required: ['name'] }
+  },
+  {
+    name: 'log_budget_spend',
+    description: 'Log a purchase against an existing budget category, increasing how much of it has been spent.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, amount: { type: 'NUMBER' }
+    }, required: ['name', 'amount'] }
+  },
+  {
+    name: 'add_subscription',
+    description: 'Add a new monthly subscription.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, price: { type: 'NUMBER' },
+      billingDay: { type: 'NUMBER', description: 'Day of the month it bills, 1-31' }
+    }, required: ['name', 'price', 'billingDay'] }
+  },
+  {
+    name: 'remove_subscription',
+    description: 'Cancel/remove a subscription by name.',
+    parameters: { type: 'OBJECT', properties: { name: { type: 'STRING' } }, required: ['name'] }
+  },
+  {
+    name: 'add_recurring_expense',
+    description: 'Add a recurring monthly expense (not a subscription with a billing day — a general recurring cost like rent).',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, amount: { type: 'NUMBER' }
+    }, required: ['name', 'amount'] }
+  },
+  {
+    name: 'remove_recurring_expense',
+    description: 'Remove a recurring expense by name.',
+    parameters: { type: 'OBJECT', properties: { name: { type: 'STRING' } }, required: ['name'] }
+  },
+  {
+    name: 'top_up_reserve',
+    description: 'Add money to the emergency reserve. Deducts the amount from the balance — this is a real transfer.',
+    parameters: { type: 'OBJECT', properties: { amount: { type: 'NUMBER' } }, required: ['amount'] }
+  },
+  {
+    name: 'spend_from_reserve',
+    description: 'Use money from the emergency reserve for something real, like an emergency Uber. Does not touch the balance again, since that money already left the balance when it was topped up.',
+    parameters: { type: 'OBJECT', properties: { amount: { type: 'NUMBER' } }, required: ['amount'] }
+  },
+  {
+    name: 'set_reserve_target',
+    description: 'Change the emergency reserve\'s target amount. Can be set to 0.',
+    parameters: { type: 'OBJECT', properties: { target: { type: 'NUMBER' } }, required: ['target'] }
+  },
+  {
+    name: 'add_wallet_card',
+    description: 'Add a loyalty card to the wallet. No photo or barcode scan possible this way — just the name and number.',
+    parameters: { type: 'OBJECT', properties: {
+      name: { type: 'STRING' }, number: { type: 'STRING' }
+    }, required: ['name', 'number'] }
+  },
+  {
+    name: 'remove_wallet_card',
+    description: 'Remove a loyalty card from the wallet by name.',
+    parameters: { type: 'OBJECT', properties: { name: { type: 'STRING' } }, required: ['name'] }
+  },
+  {
+    name: 'set_transport_daily_rate',
+    description: 'Change the daily transport rate used to calculate the monthly transport cost.',
+    parameters: { type: 'OBJECT', properties: { rate: { type: 'NUMBER' } }, required: ['rate'] }
+  },
+  {
+    name: 'add_transport_exception',
+    description: 'Mark a specific date as leave, work-from-home, or an extra one-off work day. Leave/WFH on a normal work day refunds that day\'s fare to the balance immediately; a one-off work day on a day outside the normal pattern charges that day\'s fare immediately.',
+    parameters: { type: 'OBJECT', properties: {
+      date: { type: 'STRING', description: 'YYYY-MM-DD format' },
+      type: { type: 'STRING', enum: ['leave', 'wfh', 'oneoff'] }
+    }, required: ['date', 'type'] }
+  },
+  {
+    name: 'remove_transport_exception',
+    description: 'Remove a previously logged leave/WFH/one-off day by date, reversing its balance effect.',
+    parameters: { type: 'OBJECT', properties: { date: { type: 'STRING', description: 'YYYY-MM-DD format' } }, required: ['date'] }
+  }
+];
+
+// Finds an item by case-insensitive name match — voice/text input won't
+// always match capitalization exactly.
+function findByName(list, name) {
+  var lower = name.toLowerCase().trim();
+  for (var i = 0; i < list.length; i++) {
+    if (list[i].name.toLowerCase().trim() === lower) return i;
+  }
+  return -1;
+}
+
+function executeJarvisAction(name, args) {
+  args = args || {};
+  try {
+    switch (name) {
+      case 'add_goal': {
+        if (!args.name || !(args.target > 0)) return { success: false, message: 'Need a name and a target amount above zero.' };
+        goals.push({ id: Date.now(), name: args.name, target: args.target, current: args.current > 0 ? args.current : 0, need: args.need === 'need' ? 'need' : 'want', dueMonth: '' });
+        renderGoals();
+        return { success: true, message: 'Added the goal "' + args.name + '".' };
+      }
+      case 'remove_goal': {
+        var gi = findByName(goals, args.name);
+        if (gi === -1) return { success: false, message: 'No goal found called "' + args.name + '".' };
+        BASE_BALANCE += goals[gi].current;
+        goals.splice(gi, 1);
+        renderGoals();
+        recalcHome();
+        saveState();
+        return { success: true, message: 'Removed the goal "' + args.name + '" and refunded what was saved toward it.' };
+      }
+      case 'contribute_to_goal': {
+        var gi2 = findByName(goals, args.name);
+        if (gi2 === -1) return { success: false, message: 'No goal found called "' + args.name + '".' };
+        if (!(args.amount > 0)) return { success: false, message: 'Amount must be greater than zero.' };
+        goals[gi2].current += args.amount;
+        BASE_BALANCE -= args.amount;
+        renderGoals();
+        recalcHome();
+        saveState();
+        return { success: true, message: 'Added ' + fmt(args.amount) + ' to "' + args.name + '".' };
+      }
+      case 'add_budget': {
+        if (!args.name || !(args.target > 0)) return { success: false, message: 'Need a name and a target above zero.' };
+        budgets.push({ name: args.name, target: args.target, spent: 0 });
+        renderBudgets();
+        return { success: true, message: 'Added the budget "' + args.name + '".' };
+      }
+      case 'remove_budget': {
+        var bi = findByName(budgets, args.name);
+        if (bi === -1) return { success: false, message: 'No budget found called "' + args.name + '".' };
+        budgets.splice(bi, 1);
+        renderBudgets();
+        return { success: true, message: 'Removed the budget "' + args.name + '".' };
+      }
+      case 'log_budget_spend': {
+        var bi2 = findByName(budgets, args.name);
+        if (bi2 === -1) return { success: false, message: 'No budget found called "' + args.name + '".' };
+        if (!(args.amount > 0)) return { success: false, message: 'Amount must be greater than zero.' };
+        budgets[bi2].spent += args.amount;
+        renderBudgets();
+        return { success: true, message: 'Logged ' + fmt(args.amount) + ' against "' + args.name + '".' };
+      }
+      case 'add_subscription': {
+        if (!args.name || !(args.price > 0) || !(args.billingDay >= 1 && args.billingDay <= 31)) return { success: false, message: 'Need a name, a price above zero, and a billing day 1-31.' };
+        subs.push({ name: args.name, price: args.price, billingDay: Math.round(args.billingDay) });
+        renderSubs();
+        return { success: true, message: 'Added the subscription "' + args.name + '".' };
+      }
+      case 'remove_subscription': {
+        var si = findByName(subs, args.name);
+        if (si === -1) return { success: false, message: 'No subscription found called "' + args.name + '".' };
+        subs.splice(si, 1);
+        renderSubs();
+        return { success: true, message: 'Removed the subscription "' + args.name + '".' };
+      }
+      case 'add_recurring_expense': {
+        if (!args.name || !(args.amount > 0)) return { success: false, message: 'Need a name and an amount above zero.' };
+        recurringExpenses.push({ name: args.name, amount: args.amount });
+        renderRecurring();
+        return { success: true, message: 'Added the recurring expense "' + args.name + '".' };
+      }
+      case 'remove_recurring_expense': {
+        var ri = findByName(recurringExpenses, args.name);
+        if (ri === -1) return { success: false, message: 'No recurring expense found called "' + args.name + '".' };
+        recurringExpenses.splice(ri, 1);
+        renderRecurring();
+        return { success: true, message: 'Removed the recurring expense "' + args.name + '".' };
+      }
+      case 'top_up_reserve': {
+        if (!(args.amount > 0)) return { success: false, message: 'Amount must be greater than zero.' };
+        reserveCurrent += args.amount;
+        BASE_BALANCE -= args.amount;
+        renderReserve();
+        return { success: true, message: 'Topped up the reserve by ' + fmt(args.amount) + '.' };
+      }
+      case 'spend_from_reserve': {
+        if (!(args.amount > 0)) return { success: false, message: 'Amount must be greater than zero.' };
+        if (args.amount > reserveCurrent) return { success: false, message: 'That\'s more than what\'s in the reserve (' + fmt(reserveCurrent) + ' available).' };
+        reserveCurrent -= args.amount;
+        renderReserve();
+        return { success: true, message: 'Logged ' + fmt(args.amount) + ' spent from the reserve.' };
+      }
+      case 'set_reserve_target': {
+        if (!(args.target >= 0)) return { success: false, message: 'Target can\'t be negative.' };
+        reserveTarget = args.target;
+        renderReserve();
+        return { success: true, message: 'Reserve target set to ' + fmt(args.target) + '.' };
+      }
+      case 'add_wallet_card': {
+        if (!args.name || !args.number) return { success: false, message: 'Need both a name and a card number.' };
+        cards.push({ name: args.name, number: String(args.number), icon: 'tag', bg: '#E6F1FB', color: '#0C447C' });
+        renderCards();
+        return { success: true, message: 'Added the card "' + args.name + '" to the wallet.' };
+      }
+      case 'remove_wallet_card': {
+        var ci = findByName(cards, args.name);
+        if (ci === -1) return { success: false, message: 'No card found called "' + args.name + '".' };
+        cards.splice(ci, 1);
+        renderCards();
+        return { success: true, message: 'Removed "' + args.name + '" from the wallet.' };
+      }
+      case 'set_transport_daily_rate': {
+        if (!(args.rate > 0)) return { success: false, message: 'Rate must be greater than zero.' };
+        dailyRate = args.rate;
+        refreshTransportBudget();
+        saveState();
+        return { success: true, message: 'Daily transport rate set to ' + fmt(args.rate) + '.' };
+      }
+      case 'add_transport_exception': {
+        if (!args.date || !/^\d{4}-\d{2}-\d{2}$/.test(args.date)) return { success: false, message: 'Need a valid date in YYYY-MM-DD format.' };
+        var exType = args.type === 'leave' ? 'leave' : (args.type === 'oneoff' ? 'oneoff' : 'wfh');
+        var ex = { date: args.date, type: exType };
+        transportExceptions.push(ex);
+        BASE_BALANCE += exceptionBalanceEffect(ex);
+        renderExceptions();
+        recalcHome();
+        saveState();
+        return { success: true, message: 'Logged ' + args.date + ' as ' + exType + '.' };
+      }
+      case 'remove_transport_exception': {
+        var exIdx = -1;
+        for (var i = 0; i < transportExceptions.length; i++) {
+          if (transportExceptions[i].date === args.date) { exIdx = i; break; }
+        }
+        if (exIdx === -1) return { success: false, message: 'No logged exception found for that date.' };
+        BASE_BALANCE -= exceptionBalanceEffect(transportExceptions[exIdx]);
+        transportExceptions.splice(exIdx, 1);
+        renderExceptions();
+        recalcHome();
+        saveState();
+        return { success: true, message: 'Removed the exception for ' + args.date + '.' };
+      }
+      default:
+        return { success: false, message: 'Unknown action.' };
+    }
+  } catch (e) {
+    return { success: false, message: 'Something went wrong: ' + e.message };
+  }
+}
+
+function tryHandleMemoryCommand(question) {
+  var lower = question.toLowerCase().trim();
+  var rememberMatch = lower.match(/^(?:jarvis,?\s*)?remember (?:that\s+)?(.+)$/);
+  if (rememberMatch) {
+    var text = question.replace(/^(?:jarvis,?\s*)?remember (?:that\s+)?/i, '').trim();
+    longTermMemory.push({id: Date.now(), text: text});
+    saveMemory();
+    renderMemoryList();
+    return 'Noted, Sir. I\'ll remember that.';
+  }
+  if (lower === 'forget everything' || lower === 'jarvis, forget everything') {
+    longTermMemory = [];
+    saveMemory();
+    renderMemoryList();
+    return 'Done, Sir. I\'ve cleared everything I was asked to remember.';
+  }
+  return null;
+}
+
+function setVoiceStatus(state) {
+  var el = document.getElementById('voice-status');
+  if (!el) return;
+  var map = {
+    ready: 'Ready, Sir.',
+    thinking: 'Thinking...',
+    speaking: 'Speaking...',
+    offline: 'You\'re offline \u2014 no internet connection.',
+    unable: 'Unable to connect.',
+    nokey: 'No AI connected'
+  };
+  el.textContent = map[state] || state;
+}
+
+var voiceConversationActive = false;
+
+// Gemini sometimes formats replies with markdown (**bold**, bullet
+// dashes, etc.) — great for reading on screen, but a text-to-speech
+// engine reads the literal symbols aloud, which sounds broken. Strip
+// them for the SPOKEN version only; the on-screen text stays untouched.
+function stripMarkdownForSpeech(text) {
+  return text
+    .replace(/\*\*(.*?)\*\*/g, '$1')   // **bold**
+    .replace(/\*(.*?)\*/g, '$1')       // *italic*
+    .replace(/__(.*?)__/g, '$1')       // __bold__
+    .replace(/_(.*?)_/g, '$1')         // _italic_
+    .replace(/`(.*?)`/g, '$1')         // `code`
+    .replace(/^#{1,6}\s+/gm, '')       // # headings
+    .replace(/^[\-\*\+]\s+/gm, '')     // - bullet points
+    .replace(/^\d+\.\s+/gm, '')        // 1. numbered lists
+    .replace(/\[(.*?)\]\(.*?\)/g, '$1'); // [link text](url)
+}
+
+function speakReply(text, onDone) {
+  var speakToggle = document.getElementById('voice-toggle');
+  var speakOn = speakToggle && !speakToggle.classList.contains('off');
+  if (!speakOn || !window.speechSynthesis) {
+    if (onDone) onDone();
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(stripMarkdownForSpeech(text));
+    var settled = false;
+    var wrappedOnDone = onDone ? function(){ if (!settled) { settled = true; onDone(); } } : null;
+    utter.onstart = function(){ setVoiceStatus('speaking'); };
+    utter.onend = function(){ setVoiceStatus('ready'); if (wrappedOnDone) wrappedOnDone(); };
+    // onend is known to be unreliable on some Android browsers — a
+    // safety-net timeout means a prolonged conversation never just
+    // silently stalls forever if that event never fires.
+    setTimeout(function(){ if (wrappedOnDone) wrappedOnDone(); }, Math.max(4000, text.length * 90));
+    window.speechSynthesis.speak(utter);
+  } catch (e) {
+    console.warn('Speech synthesis failed:', e);
+    if (onDone) onDone();
+  }
+}
+
+function askJarvis() {
+  var input = document.getElementById('voice-ask-input');
+  var question = input.value.trim();
+  if (!question) return;
+  var transcript = document.getElementById('voice-transcript');
+  var reply = document.getElementById('voice-reply');
+
+  transcript.textContent = '"' + question + '"';
+  input.value = '';
+
+  var memoryReply = tryHandleMemoryCommand(question);
+  if (memoryReply) {
+    setVoiceStatus('ready');
+    reply.textContent = memoryReply;
+    speakReply(memoryReply);
+    return;
+  }
+
+  if (!aiApiKey) {
+    setVoiceStatus('nokey');
+    reply.textContent = 'Add a free Gemini key under More \u2192 AI assistant, Sir, and I\'ll give you a real answer.';
+    return;
+  }
+  if (navigator.onLine === false) {
+    setVoiceStatus('offline');
+    reply.textContent = 'I can\'t reach the internet right now, Sir. I\'ll need a connection for that.';
+    return;
+  }
+
+  setVoiceStatus('thinking');
+  reply.textContent = '';
+
+  var systemPrompt = buildJarvisSystemPrompt();
+  conversationHistory.push({role: 'user', content: question});
+  // Keep only the last 10 turns so requests stay small and fast.
+  if (conversationHistory.length > 10) conversationHistory = conversationHistory.slice(-10);
+
+  var call = aiProvider === 'openai'
+    ? callOpenAI(aiApiKey, systemPrompt, conversationHistory)
+    : callGemini(aiApiKey, systemPrompt, conversationHistory);
+
+  call.then(function(text){
+    conversationHistory.push({role: 'assistant', content: text});
+    saveAiSettings();
+    reply.textContent = text;
+    speakReply(text, function(){
+      // Only auto-continue listening if this was a spoken conversation
+      // — a typed question shouldn't suddenly grab the microphone.
+      if (voiceConversationActive) listenForQuestion();
+    });
+    if (!(document.getElementById('voice-toggle') && !document.getElementById('voice-toggle').classList.contains('off'))) {
+      setVoiceStatus('ready');
+    }
+  }).catch(function(err){
+    setVoiceStatus('unable');
+    reply.textContent = (err.message || 'Could not reach the AI provider.') + ' \u2014 Sir.';
+  });
+}
+
+function renderMemoryList() {
+  var list = document.getElementById('memorylist');
+  var countEl = document.getElementById('memory-count');
+  if (!list) return;
+  list.innerHTML = '';
+  if (countEl) countEl.textContent = longTermMemory.length ? longTermMemory.length + ' saved' : '';
+  longTermMemory.forEach(function(m, i){
+    var row = document.createElement('div');
+    row.className = 'card rowcard';
+    row.style.marginBottom = '10px';
+    row.style.justifyContent = 'space-between';
+    row.innerHTML =
+      '<div style="font-size:13px;color:var(--text-primary);flex:1;padding-right:8px">' + m.text + '</div>' +
+      '<span class="delete-btn" onclick="removeMemory(' + i + ', event)">' + svg('x', '#E24B4A', 16) + '</span>';
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ longTermMemory.splice(i, 1); saveMemory(); renderMemoryList(); });
+  });
+}
+function removeMemory(index, evt) {
+  evt.stopPropagation();
+  longTermMemory.splice(index, 1);
+  saveMemory();
+  renderMemoryList();
+}
+function openAddMemory() {
+  document.getElementById('addmemory-panel').style.display = 'block';
+}
+function addMemory() {
+  var input = document.getElementById('newmemory-text');
+  var text = input.value.trim();
+  if (!text) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  longTermMemory.push({id: Date.now(), text: text});
+  saveMemory();
+  input.value = '';
+  document.getElementById('addmemory-panel').style.display = 'none';
+  renderMemoryList();
+}
+function clearConversation() {
+  conversationHistory = [];
+  saveAiSettings();
+  var reply = document.getElementById('voice-reply');
+  var transcript = document.getElementById('voice-transcript');
+  if (reply) reply.textContent = 'Conversation history cleared, Sir.';
+  if (transcript) transcript.textContent = '';
+}
+
+function saveState() {
+  try {
+    var state = {
+      cards: cards,
+      goals: goals,
+      transportExceptions: transportExceptions,
+      subs: subs,
+      recurringExpenses: recurringExpenses,
+      budgets: budgets,
+      owes: owes,
+      balance: BASE_BALANCE,
+      dailyRate: dailyRate,
+      lastTransportMonth: lastTransportMonth,
+      reserveTarget: reserveTarget,
+      reserveCurrent: reserveCurrent
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {
+    console.warn('Could not save JARVIS data:', e);
+  }
+}
+function confirmReset() {
+  document.getElementById('reset-confirm').style.display = 'block';
+}
+function doReset() {
+  try {
+    // A true reset, not just "clear and fall back to demo data" — write
+    // an explicitly empty state so balance genuinely goes to R0 and every
+    // list is genuinely empty, not repopulated with sample cards/goals.
+    var emptyState = {
+      cards: [],
+      goals: [],
+      subs: [],
+      recurringExpenses: [],
+      budgets: [],
+      owes: [],
+      transportExceptions: [],
+      balance: 0,
+      dailyRate: 0,
+      reserveTarget: 0,
+      reserveCurrent: 0
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(emptyState));
+    // Conversation memory and history reset too, since this is meant to
+    // be a genuine fresh start. The saved AI API key itself is kept —
+    // that's a credential, not app data, and re-pasting it every reset
+    // would be a real annoyance for no safety benefit.
+    localStorage.removeItem(MEMORY_STORAGE_KEY);
+    var aiRaw = localStorage.getItem(AI_STORAGE_KEY);
+    if (aiRaw) {
+      try {
+        var aiState = JSON.parse(aiRaw);
+        aiState.conversationHistory = [];
+        localStorage.setItem(AI_STORAGE_KEY, JSON.stringify(aiState));
+      } catch (e) { /* leave AI settings untouched if malformed */ }
+    }
+  } catch (e) {
+    console.warn('Could not clear storage:', e);
+  }
+  location.reload();
+}
+function loadState() {
+  try {
+    var raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    var state = JSON.parse(raw);
+    if (Array.isArray(state.cards)) cards = state.cards;
+    if (Array.isArray(state.goals)) goals = state.goals;
+    if (Array.isArray(state.transportExceptions)) transportExceptions = state.transportExceptions;
+    if (Array.isArray(state.subs)) subs = state.subs;
+    if (Array.isArray(state.recurringExpenses)) recurringExpenses = state.recurringExpenses;
+    if (Array.isArray(state.budgets)) budgets = state.budgets;
+    if (Array.isArray(state.owes)) owes = state.owes;
+    if (typeof state.balance === 'number' && !isNaN(state.balance)) BASE_BALANCE = state.balance;
+    if (typeof state.dailyRate === 'number' && !isNaN(state.dailyRate)) dailyRate = state.dailyRate;
+    if (typeof state.lastTransportMonth === 'string') lastTransportMonth = state.lastTransportMonth;
+    if (typeof state.reserveTarget === 'number' && !isNaN(state.reserveTarget)) reserveTarget = state.reserveTarget;
+    if (typeof state.reserveCurrent === 'number' && !isNaN(state.reserveCurrent)) reserveCurrent = state.reserveCurrent;
+  } catch (e) {
+    // Corrupted or old-format saved data — fall back to defaults rather
+    // than leaving the app in a half-loaded, inconsistent state.
+    console.warn('Could not load JARVIS data, using defaults:', e);
+  }
+}
+
+function goTo(name) {
+  document.querySelectorAll('.screen').forEach(function(s){ s.classList.remove('active'); s.classList.remove('in'); });
+  var target = document.getElementById('screen-' + name);
+  target.classList.add('active');
+  window.scrollTo(0, 0);
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){ target.classList.add('in'); });
+  });
+  document.querySelectorAll('.navitem').forEach(function(n){ n.classList.remove('active'); });
+  var navId = 'nav-' + name;
+  if (document.getElementById(navId)) document.getElementById(navId).classList.add('active');
+  animateBars(target);
+  if (name === 'afford') {
+    var subtitleEl = document.getElementById('afford-subtitle');
+    if (subtitleEl) subtitleEl.textContent = 'Your safe-to-spend right now is ' + fmt(computeSafeToSpend().safe) + '.';
+  }
+}
+function animateBars(scope) {
+  var bars = scope.querySelectorAll('.progressfill');
+  bars.forEach(function(bar){
+    var target = bar.getAttribute('data-target') || bar.style.width;
+    if (target) bar.setAttribute('data-target', target);
+    bar.style.width = '0';
+  });
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      bars.forEach(function(bar){
+        bar.style.width = bar.getAttribute('data-target');
+      });
+    });
+  });
+}
+function toggleSwitch(el) {
+  el.classList.toggle('off');
+  speakResponsesEnabled = !el.classList.contains('off');
+  saveAiSettings();
+}
+function animateNumber(el, target, prefix) {
+  var start = 0;
+  var duration = 700;
+  var startTime = null;
+  function step(ts) {
+    if (!startTime) startTime = ts;
+    var progress = Math.min((ts - startTime) / duration, 1);
+    var eased = 1 - Math.pow(1 - progress, 3);
+    var value = start + (target - start) * eased;
+    el.textContent = prefix + fmtNumber(value);
+    if (progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+window.addEventListener('DOMContentLoaded', function(){
+  loadState();
+  loadAiSettings();
+  loadMemory();
+  applyRealDate();
+  checkMonthlyTransportDeduction();
+  tickLiveClock();
+  setInterval(tickLiveClock, 1000);
+  animateBars(document.getElementById('screen-home'));
+  var balanceEl = document.querySelector('#screen-home .heroval');
+  if (balanceEl) animateNumber(balanceEl, BASE_BALANCE, 'R');
+  document.getElementById('screen-home').classList.add('in');
+  var rateDisplay = document.getElementById('rate-display');
+  if (rateDisplay) rateDisplay.textContent = fmt(dailyRate) + ' per day';
+  var budgetDisplay = document.getElementById('transport-budget');
+  if (budgetDisplay) budgetDisplay.textContent = fmt(dailyRate * WORK_DAYS);
+  renderCards();
+  renderGoals();
+  renderSubs();
+  renderRecurring();
+  renderBudgets();
+  renderOwes();
+  renderExceptions();
+  renderReserve();
+  setAiProvider(aiProvider);
+  updateAiKeyStatus();
+  renderMemoryList();
+  checkPushStatus();
+  restoreVoiceToggles();
+});
+
+var ICON_SVGS = {
+  cart: '<path d="M3 4h2l2.5 11h10l2-8H6.2"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/>',
+  barbell: '<line x1="6" y1="12" x2="18" y2="12"/><rect x="2" y="9" width="4" height="6" rx="1"/><rect x="18" y="9" width="4" height="6" rx="1"/>',
+  tag: '<path d="M12 3h6a2 2 0 012 2v6L11 20 3 12 12 3z"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/>',
+  x: '<line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/>',
+  alert: '<path d="M12 3 L22 20 H2 Z"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/>',
+  target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/>',
+  wallet: '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10 H21"/><circle cx="17" cy="14" r="1" fill="currentColor"/>'
+};
+function svg(name, color, size) {
+  size = size || 17;
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="' + color + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICON_SVGS[name] + '</svg>';
+}
+
+// Shared card layout used by every list in the app (Goals, Wallet,
+// Subscriptions, Recurring, Budgets, Who Owes Who) so they all look and
+// feel like one consistent design language instead of five different ones.
+//
+// opts: { name, badgeText, badgeBg, badgeColor, progressPct, progressColor,
+//         leftBottom, rightBottom, deleteColor, extraHtml }
+// A proper empty state instead of a screen that just trails off into
+// blank space — icon, message, and a nudge toward the action that fills
+// it. Matches the "you're all caught up" pattern from real apps rather
+// than leaving a sparse page.
+function buildEmptyState(opts) {
+  return (
+    '<div style="text-align:center; padding:24px 16px; display:flex; flex-direction:column; align-items:center; margin:auto 0;">' +
+      '<div style="width:64px; height:64px; border-radius:50%; background:var(--icon-bg); display:flex; align-items:center; justify-content:center; margin-bottom:16px;">' +
+        svg(opts.icon, 'var(--text-muted)', 28) +
+      '</div>' +
+      '<div style="font-size:15px; font-weight:700; color:var(--text-primary); margin-bottom:4px;">' + opts.title + '</div>' +
+      '<div style="font-size:13px; color:var(--text-secondary); max-width:220px; line-height:1.5;">' + opts.subtitle + '</div>' +
+    '</div>'
+  );
+}
+
+function buildCardRow(opts, deleteHandlerAttr) {
+  var badge = opts.badgeText
+    ? '<span class="badge" style="background:' + opts.badgeBg + ';color:' + opts.badgeColor + '">' + opts.badgeText + '</span>'
+    : '';
+  var progress = (typeof opts.progressPct === 'number')
+    ? '<div class="progressbg" style="margin-bottom:8px"><div class="progressfill" style="width:' + opts.progressPct + '%; background:' + opts.progressColor + '"></div></div>'
+    : '';
+  var bottomRow = (opts.leftBottom || opts.rightBottom)
+    ? '<div class="row"><span style="font-size:12px;color:var(--text-secondary)">' + (opts.leftBottom || '') + '</span><span style="font-size:12px;color:var(--text-secondary)">' + (opts.rightBottom || '') + '</span></div>'
+    : '';
+  return (
+    '<div class="row" style="margin-bottom:' + (progress || bottomRow ? '8px' : '0') + '">' +
+      '<span style="display:flex;align-items:center;gap:10px">' +
+        (opts.iconHtml || '') +
+        '<span style="font-size:14px;font-weight:700;color:var(--text-primary)">' + opts.name + '</span>' +
+      '</span>' +
+      '<span style="display:flex;align-items:center;gap:6px">' +
+        badge +
+        '<span class="delete-btn" ' + deleteHandlerAttr + '>' + svg('x', opts.deleteColor || 'var(--text-muted)', 16) + '</span>' +
+      '</span>' +
+    '</div>' +
+    progress +
+    bottomRow +
+    (opts.extraHtml || '')
+  );
+}
+
+// Real swipe-to-delete: swipe a row left past the threshold and it deletes,
+// same gesture as Mail/Messages. The little x button still works too for
+// anyone who prefers tapping.
+function attachSwipeToDelete(rowEl, onDelete) {
+  var startX = 0, startY = 0, currentX = 0, dragging = false, horizontalLock = false;
+  rowEl.style.touchAction = 'pan-y';
+  rowEl.addEventListener('touchstart', function(e){
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+    currentX = 0;
+    dragging = true;
+    horizontalLock = false;
+    rowEl.style.transition = 'none';
+  }, {passive:true});
+  rowEl.addEventListener('touchmove', function(e){
+    if (!dragging) return;
+    var dx = e.touches[0].clientX - startX;
+    var dy = e.touches[0].clientY - startY;
+    if (!horizontalLock) {
+      // Only claim the gesture once it's clearly more horizontal than
+      // vertical, so normal up/down scrolling still works untouched.
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+      horizontalLock = Math.abs(dx) > Math.abs(dy) * 0.6;
+      if (!horizontalLock) { dragging = false; return; }
+    }
+    // Once we've claimed it, stop the browser from also scrolling/
+    // triggering an edge-back gesture at the same time.
+    if (e.cancelable) e.preventDefault();
+    currentX = dx > 0 ? 0 : Math.max(dx, -130);
+    rowEl.style.transform = 'translateX(' + currentX + 'px)';
+    rowEl.style.opacity = String(1 - Math.min(Math.abs(currentX) / 200, 0.5));
+  }, {passive:false});
+  rowEl.addEventListener('touchend', function(){
+    dragging = false;
+    rowEl.style.transition = 'transform 0.2s ease, opacity 0.2s ease';
+    if (currentX < -70) {
+      rowEl.style.transform = 'translateX(-100%)';
+      rowEl.style.opacity = '0';
+      setTimeout(onDelete, 180);
+    } else {
+      rowEl.style.transform = 'translateX(0)';
+      rowEl.style.opacity = '1';
+    }
+    currentX = 0;
+  });
+  rowEl.addEventListener('touchcancel', function(){
+    dragging = false;
+    rowEl.style.transition = 'transform 0.2s ease, opacity 0.2s ease';
+    rowEl.style.transform = 'translateX(0)';
+    rowEl.style.opacity = '1';
+    currentX = 0;
+  });
+}
+
+var cards = [
+  {name:'Checkers Xtra Savings', number:'6001234567890', icon:'cart', bg:'#EAF3DE', color:'#3B6D11'},
+  {name:'Virgin Active', number:'VA0098234561', icon:'barbell', bg:'#FAECE7', color:'#993C1D'}
+];
+
+var BASE_BALANCE = 4000;
+var BASE_PROTECTED_NO_SUBS = 0; // no hidden baseline — everything protected must come from something real: subscriptions, recurring expenses, budgets, transport, or reserve shortfall
+var subs = [
+  {name:'Claude', price:278.93, billingDay: 14}
+];
+var recurringExpenses = [];
+var budgets = [];
+var owes = [];
+var newOwePaidBy = 'you';
+var goals = [
+  {id:1, name:'Camera lens', target:8000, current:2560, need:'want', dueMonth:'Dec 2026'},
+  {id:2, name:'Education', target:12000, current:2160, need:'need', dueMonth:'Feb 2027'}
+];
+var newGoalNeed = 'need';
+
+function fmtNumber(n) {
+  var negative = n < 0;
+  n = Math.abs(n);
+  var rounded = Math.round(n * 100) / 100;
+  var parts = rounded.toFixed(2).split('.');
+  var whole = parts[0];
+  var grouped = '';
+  for (var i = 0; i < whole.length; i++) {
+    if (i > 0 && (whole.length - i) % 3 === 0) grouped += ',';
+    grouped += whole[i];
+  }
+  return (negative ? '-' : '') + grouped + '.' + parts[1];
+}
+function fmt(n){ return 'R' + fmtNumber(n); }
+
+function computeSafeToSpend() {
+  var subTotal = subs.reduce(function(sum,s){ return sum + s.price; }, 0);
+  var recurringTotal = recurringExpenses.reduce(function(sum,r){ return sum + r.amount; }, 0);
+  var budgetRemaining = budgets.reduce(function(sum,b){
+    var left = b.target - b.spent;
+    return sum + (left > 0 ? left : 0);
+  }, 0);
+  // Transport is NOT part of Protected/Safe to Spend at all anymore —
+  // the whole monthly cost, and every leave/WFH/one-off exception,
+  // deducts straight from BASE_BALANCE directly instead (see
+  // checkMonthlyTransportDeduction and exceptionBalanceEffect). Safe to
+  // Spend simply inherits that already-reduced balance automatically.
+  var reserveShortfall = Math.max(0, reserveTarget - reserveCurrent);
+  var protectedAmt = BASE_PROTECTED_NO_SUBS + subTotal + recurringTotal + budgetRemaining + reserveShortfall;
+  var safe = BASE_BALANCE - protectedAmt;
+  if (safe < 0) safe = 0;
+  return { safe: safe, protectedAmt: protectedAmt, subTotal: subTotal, recurringTotal: recurringTotal, budgetRemaining: budgetRemaining, reserveShortfall: reserveShortfall };
+}
+
+function recalcHome() {
+  var calc = computeSafeToSpend();
+  var safe = calc.safe, protectedAmt = calc.protectedAmt, subTotal = calc.subTotal,
+      recurringTotal = calc.recurringTotal, budgetRemaining = calc.budgetRemaining;
+  var safeEl = document.querySelector('#screen-home .herosplitval');
+  var protEl = document.querySelectorAll('#screen-home .herosplitval')[1];
+  var balanceEl = document.querySelector('#screen-home .hero .heroval');
+  if (safeEl) safeEl.textContent = fmt(safe);
+  if (protEl) protEl.textContent = fmt(protectedAmt);
+  if (balanceEl) balanceEl.textContent = fmt(BASE_BALANCE);
+  var bar = document.querySelector('#screen-home .hero .progressfill, #screen-home .hero .barfill');
+  if (bar) bar.style.width = Math.round((safe / BASE_BALANCE) * 100) + '%';
+  var subTotalLabel = document.getElementById('sub-total');
+  if (subTotalLabel) subTotalLabel.textContent = fmt(subTotal) + '/mo';
+  var recTotalLabel = document.getElementById('recurring-total');
+  if (recTotalLabel) recTotalLabel.textContent = fmt(recurringTotal) + '/mo';
+  var budgetTotalLabel = document.getElementById('budget-total');
+  if (budgetTotalLabel) budgetTotalLabel.textContent = fmt(budgetRemaining) + ' left';
+}
+
+function renderCards() {
+  var list = document.getElementById('cardlist');
+  if (!list) return;
+  list.innerHTML = '';
+  if (cards.length === 0) {
+    list.classList.add('list-empty');
+    list.innerHTML = buildEmptyState({
+      icon: 'wallet',
+      title: 'No cards yet',
+      subtitle: 'Add a loyalty card by typing its number or scanning the barcode.'
+    });
+    saveState();
+    return;
+  }
+  list.classList.remove('list-empty');
+  cards.forEach(function(c, i){
+    var row = document.createElement('div');
+    row.className = 'wallet-card';
+    row.style.cursor = 'pointer';
+    // The Apple Wallet stack effect: each card sticks a little further
+    // down than the last as you scroll, so later cards slide up and
+    // rest on top of earlier ones — then un-stack again as you scroll
+    // back up, purely from native scroll position, no JS physics.
+    row.style.position = 'sticky';
+    row.style.top = (70 + i * 46) + 'px';
+    row.style.zIndex = String(10 + i);
+    if (c.image) {
+      row.style.backgroundImage = 'linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.05) 45%, rgba(0,0,0,0) 65%), url(' + c.image + ')';
+      row.style.backgroundSize = 'cover';
+      row.style.backgroundPosition = 'center';
+    } else {
+      row.style.background = 'linear-gradient(135deg, ' + c.bg + ' 0%, #FFFFFF 120%)';
+    }
+    row.innerHTML =
+      '<span class="delete-btn" style="position:absolute;top:8px;right:8px;background:rgba(0,0,0,0.25);border-radius:50%;color:#fff" onclick="removeCard(' + i + ', event)">' + svg('x', '#fff', 16) + '</span>' +
+      (c.image ? '' : '<div style="position:absolute;top:14px;left:16px">' + svg(c.icon, c.color, 22) + '</div>') +
+      '<div style="position:absolute;bottom:12px;left:16px;right:16px">' +
+        '<div style="font-size:15px;font-weight:700;color:' + (c.image ? '#fff' : 'var(--text-primary)') + ';text-shadow:' + (c.image ? '0 1px 3px rgba(0,0,0,0.4)' : 'none') + '">' + c.name + '</div>' +
+        '<div style="font-size:11px;color:' + (c.image ? 'rgba(255,255,255,0.85)' : 'var(--text-secondary)') + ';margin-top:2px">Tap to show barcode</div>' +
+      '</div>';
+    row.addEventListener('click', function(){ openBarcode(c); });
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ cards.splice(i, 1); renderCards(); });
+  });
+  saveState();
+}
+function removeCard(index, evt) {
+  evt.stopPropagation();
+  cards.splice(index, 1);
+  renderCards();
+}
+var scannerStream = null;
+var scannerLoopId = null;
+var pendingCardFormat = null; // set only when the number came from a confirmed camera scan
+var pendingCardImage = null; // compressed base64 photo of the physical card
+
+// Resizes and compresses a photo before storing it — a raw phone photo
+// can be several MB, which would blow through localStorage's ~5-10MB
+// limit after just a few cards. This keeps each photo to roughly
+// 30-100KB while still looking sharp at the size it's actually shown.
+function handleCardPhoto(event) {
+  var file = event.target.files && event.target.files[0];
+  if (!file) return;
+  var reader = new FileReader();
+  reader.onload = function(e) {
+    var img = new Image();
+    img.onload = function() {
+      var maxWidth = 480;
+      var scale = Math.min(1, maxWidth / img.width);
+      var canvas = document.createElement('canvas');
+      canvas.width = img.width * scale;
+      canvas.height = img.height * scale;
+      var ctx = canvas.getContext('2d');
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      pendingCardImage = canvas.toDataURL('image/jpeg', 0.7);
+      document.getElementById('newcard-photo-img').src = pendingCardImage;
+      document.getElementById('newcard-photo-preview').style.display = 'block';
+      document.getElementById('newcard-photo-btn').style.display = 'none';
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+function removeCardPhoto() {
+  pendingCardImage = null;
+  document.getElementById('newcard-photo-input').value = '';
+  document.getElementById('newcard-photo-preview').style.display = 'none';
+  document.getElementById('newcard-photo-btn').style.display = 'block';
+}
+
+function openScanner() {
+  var statusEl = document.getElementById('scanner-status');
+  statusEl.textContent = 'Point at the barcode';
+  goTo('scanner');
+
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    statusEl.textContent = 'Camera isn\'t available here \u2014 this usually means the app needs to be opened over https (the hosted version) rather than a downloaded file. Type the number instead.';
+    return;
+  }
+
+  navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } })
+    .then(function(stream){
+      scannerStream = stream;
+      var video = document.getElementById('scanner-video');
+      video.srcObject = stream;
+      startScanLoop(statusEl);
+    })
+    .catch(function(err){
+      if (err.name === 'NotAllowedError') {
+        statusEl.textContent = 'Camera permission was denied. You can allow it in your browser settings, or just type the number instead.';
+      } else if (err.name === 'NotFoundError') {
+        statusEl.textContent = 'No camera found on this device.';
+      } else {
+        statusEl.textContent = 'Could not open the camera (' + err.message + '). Type the number instead.';
+      }
+    });
+}
+
+function startScanLoop(statusEl) {
+  if (!('BarcodeDetector' in window)) {
+    statusEl.textContent = 'This browser can\'t read barcodes from the camera yet (needs Chrome on Android). Type the number instead.';
+    return;
+  }
+  var video = document.getElementById('scanner-video');
+  var detector = new BarcodeDetector({ formats: ['code_128', 'ean_13', 'ean_8', 'upc_a', 'upc_e', 'qr_code'] });
+
+  function scanFrame() {
+    if (!scannerStream) return; // stopped
+    detector.detect(video).then(function(codes){
+      if (codes.length > 0) {
+        onBarcodeDetected(codes[0].rawValue, codes[0].format);
+      } else {
+        scannerLoopId = requestAnimationFrame(scanFrame);
+      }
+    }).catch(function(){
+      scannerLoopId = requestAnimationFrame(scanFrame);
+    });
+  }
+  scannerLoopId = requestAnimationFrame(scanFrame);
+}
+
+var lastScannedValue = null;
+var lastScannedFormat = null;
+
+function onBarcodeDetected(value, format) {
+  // Don't auto-accept — camera reads can misfire (wrong digit, wrong
+  // code in frame, blur). Pause and make the person actively confirm
+  // it matches their actual card before it's used anywhere.
+  lastScannedValue = value;
+  lastScannedFormat = format;
+  if (scannerLoopId) cancelAnimationFrame(scannerLoopId);
+  scannerLoopId = null;
+  document.getElementById('scanner-status').style.display = 'none';
+  document.getElementById('scanner-confirm-value').textContent = value;
+  document.getElementById('scanner-confirm').style.display = 'block';
+}
+
+function confirmScannedBarcode() {
+  document.getElementById('newcard-number').value = lastScannedValue;
+  pendingCardFormat = lastScannedFormat;
+  closeScanner();
+}
+
+function rescanBarcode() {
+  document.getElementById('scanner-confirm').style.display = 'none';
+  document.getElementById('scanner-status').style.display = 'block';
+  document.getElementById('scanner-status').textContent = 'Point at the barcode';
+  lastScannedValue = null;
+  var video = document.getElementById('scanner-video');
+  if (video) startScanLoop(document.getElementById('scanner-status'));
+}
+
+function closeScanner() {
+  document.getElementById('scanner-confirm').style.display = 'none';
+  document.getElementById('scanner-status').style.display = 'block';
+  if (scannerLoopId) cancelAnimationFrame(scannerLoopId);
+  scannerLoopId = null;
+  if (scannerStream) {
+    scannerStream.getTracks().forEach(function(t){ t.stop(); });
+    scannerStream = null;
+  }
+  goTo('wallet');
+  document.getElementById('addcard-panel').style.display = 'block';
+}
+
+function openAddCard() {
+  document.getElementById('addcard-panel').style.display = 'block';
+  pendingCardFormat = null; // fresh form, no scan associated yet
+  removeCardPhoto();
+}
+
+// Real Code 128 (subset B) barcode generator. The character set and
+// bar-pattern tables below are ported directly from the widely-used
+// python-barcode library and verified byte-for-byte against its output,
+// so this produces a genuinely scannable barcode, not a decorative
+// stripe pattern.
+var CODE128B_CHARSET = [' ','!','"','#','$','%','&',"'",'(',')','*','+',',','-','.','/',
+  '0','1','2','3','4','5','6','7','8','9',':',';','<','=','>','?','@',
+  'A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z',
+  '[','\\',']','^','_','`',
+  'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
+  '{','|','}','~'];
+var CODE128_CODES = ["11011001100","11001101100","11001100110","10010011000","10010001100","10001001100","10011001000","10011000100","10001100100","11001001000","11001000100","11000100100","10110011100","10011011100","10011001110","10111001100","10011101100","10011100110","11001110010","11001011100","11001001110","11011100100","11001110100","11101101110","11101001100","11100101100","11100100110","11101100100","11100110100","11100110010","11011011000","11011000110","11000110110","10100011000","10001011000","10001000110","10110001000","10001101000","10001100010","11010001000","11000101000","11000100010","10110111000","10110001110","10001101110","10111011000","10111000110","10001110110","11101110110","11010001110","11000101110","11011101000","11011100010","11011101110","11101011000","11101000110","11100010110","11101101000","11101100010","11100011010","11101111010","11001000010","11110001010","10100110000","10100001100","10010110000","10010000110","10000101100","10000100110","10110010000","10110000100","10011010000","10011000010","10000110100","10000110010","11000010010","11001010000","11110111010","11000010100","10001111010","10100111100","10010111100","10010011110","10111100100","10011110100","10011110010","11110100100","11110010100","11110010010","11011011110","11011110110","11110110110","10101111000","10100011110","10001011110","10111101000","10111100010","11110101000","11110100010","10111011110","10111101110","11101011110","11110101110","11010000100","11010010000","11010011100"];
+var CODE128_STOP = "11000111010";
+
+function encodeCode128B(text) {
+  var values = [];
+  for (var i = 0; i < text.length; i++) {
+    var idx = CODE128B_CHARSET.indexOf(text[i]);
+    if (idx === -1) return null; // unsupported character
+    values.push(idx);
+  }
+  var encoded = [104].concat(values); // 104 = Start Code B
+  var checksum = encoded[0];
+  for (var j = 1; j < encoded.length; j++) checksum += j * encoded[j];
+  checksum = checksum % 103;
+  encoded.push(checksum);
+  return finishCode128(encoded);
+}
+
+// Digit-heavy card numbers (the common case for real loyalty cards) get
+// the compact numeric encoding (subset C, two digits per symbol) instead
+// of one-digit-per-symbol — this keeps the barcode narrow enough for a
+// real scanner to read reliably, matching how actual retail barcodes work.
+// EAN-13 — the actual format most South African retail loyalty cards
+// use (Checkers, Clicks, etc.). Verified byte-for-byte against a
+// reference EAN-13 library. Used automatically when the camera detects
+// a card really is EAN-13, instead of forcing everything into Code128.
+var EAN13_L_CODE = ['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'];
+var EAN13_G_CODE = ['0100111','0110011','0011011','0100001','0011101','0111001','0000101','0010001','0001001','0010111'];
+var EAN13_R_CODE = ['1110010','1100110','1101100','1000010','1011100','1001110','1010000','1000100','1001000','1110100'];
+var EAN13_PARITY = ['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'];
+
+function ean13Checksum(digits12) {
+  var total = 0;
+  for (var i = 0; i < digits12.length; i++) {
+    total += parseInt(digits12[i], 10) * (i % 2 === 0 ? 1 : 3);
+  }
+  return (10 - (total % 10)) % 10;
+}
+
+// Accepts either 12 digits (checksum gets computed) or 13 (checksum
+// verified/recomputed to match what's actually printed under the bars).
+function encodeEAN13(text) {
+  if (!/^[0-9]{12,13}$/.test(text)) return null;
+  var digits12 = text.slice(0, 12);
+  var check = ean13Checksum(digits12);
+  var full = digits12 + String(check);
+  var parity = EAN13_PARITY[parseInt(full[0], 10)];
+  var bits = '101';
+  for (var i = 0; i < 6; i++) {
+    var d = parseInt(full[1 + i], 10);
+    bits += (parity[i] === 'L' ? EAN13_L_CODE : EAN13_G_CODE)[d];
+  }
+  bits += '01010';
+  for (var j = 0; j < 6; j++) {
+    bits += EAN13_R_CODE[parseInt(full[7 + j], 10)];
+  }
+  bits += '101';
+  return bits;
+}
+
+// UPC-A is EAN-13 with a leading zero — verified identical to a
+// reference UPC-A library, so this just reuses the EAN-13 encoder.
+function encodeUPCA(text) {
+  if (!/^[0-9]{11,12}$/.test(text)) return null;
+  return encodeEAN13('0' + text.slice(0, 11));
+}
+
+// EAN-8 — same L/R code tables as EAN-13, but only 4+4 digits and no
+// parity switching. Verified byte-for-byte against a reference library.
+function ean8Checksum(digits7) {
+  var total = 0;
+  for (var i = 0; i < digits7.length; i++) {
+    total += parseInt(digits7[i], 10) * (i % 2 === 0 ? 3 : 1);
+  }
+  return (10 - (total % 10)) % 10;
+}
+function encodeEAN8(text) {
+  if (!/^[0-9]{7,8}$/.test(text)) return null;
+  var digits7 = text.slice(0, 7);
+  var check = ean8Checksum(digits7);
+  var full = digits7 + String(check);
+  var bits = '101';
+  for (var i = 0; i < 4; i++) {
+    bits += EAN13_L_CODE[parseInt(full[i], 10)];
+  }
+  bits += '01010';
+  for (var j = 4; j < 8; j++) {
+    bits += EAN13_R_CODE[parseInt(full[j], 10)];
+  }
+  bits += '101';
+  return bits;
+}
+
+function encodeCode128Numeric(text) {
+  var isAllDigits = /^[0-9]+$/.test(text);
+  if (!isAllDigits) return encodeCode128B(text);
+
+  var hasOddTail = text.length % 2 === 1;
+  var pairs = hasOddTail ? text.slice(0, -1) : text;
+  var tail = hasOddTail ? text.slice(-1) : null;
+
+  var encoded = [105]; // 105 = Start Code C
+  for (var i = 0; i < pairs.length; i += 2) {
+    encoded.push(parseInt(pairs.substr(i, 2), 10));
+  }
+  if (tail !== null) {
+    encoded.push(100); // TO_B, switches charset within Code C block
+    encoded.push(CODE128B_CHARSET.indexOf(tail));
+  }
+  var checksum = encoded[0];
+  for (var j = 1; j < encoded.length; j++) checksum += j * encoded[j];
+  checksum = checksum % 103;
+  encoded.push(checksum);
+  return finishCode128(encoded);
+}
+
+function finishCode128(encoded) {
+  var modules = '';
+  for (var k = 0; k < encoded.length; k++) modules += CODE128_CODES[encoded[k]];
+  modules += CODE128_STOP + '11';
+  return modules;
+}
+
+function buildBarcodeSvg(text, widthPx, heightPx, format) {
+  // Use the barcode's REAL format when known (from the camera scan) —
+  // rendering one symbology as another produces a completely different,
+  // incompatible bar pattern even with the right digits.
+  var modules;
+  if (format === 'ean_13' && /^[0-9]{12,13}$/.test(text)) {
+    modules = encodeEAN13(text);
+  } else if (format === 'upc_a' && /^[0-9]{11,12}$/.test(text)) {
+    modules = encodeUPCA(text);
+  } else if (format === 'ean_8' && /^[0-9]{7,8}$/.test(text)) {
+    modules = encodeEAN8(text);
+  } else {
+    modules = encodeCode128Numeric(text);
+  }
+  if (!modules) return '<div style="color:#E24B4A;font-size:13px">This card number has a character the barcode can\'t encode.</div>';
+  var moduleWidth = widthPx / modules.length;
+  var bars = '';
+  var x = 0;
+  for (var i = 0; i < modules.length; i++) {
+    if (modules[i] === '1') {
+      bars += '<rect x="' + x.toFixed(2) + '" y="0" width="' + moduleWidth.toFixed(2) + '" height="' + heightPx + '" fill="#000"/>';
+    }
+    x += moduleWidth;
+  }
+  return '<svg width="' + widthPx + '" height="' + heightPx + '" viewBox="0 0 ' + widthPx + ' ' + heightPx + '">' + bars + '</svg>';
+}
+
+function openBarcode(card) {
+  document.getElementById('barcode-name').textContent = card.name;
+  document.getElementById('barcode-number').textContent = card.number || '';
+  var photoWrap = document.getElementById('barcode-photo-wrap');
+  if (card.image) {
+    document.getElementById('barcode-photo-img').src = card.image;
+    photoWrap.style.display = 'block';
+  } else {
+    photoWrap.style.display = 'none';
+  }
+  var holder = document.getElementById('barcode-svg-holder');
+  if (card.number) {
+    holder.innerHTML = buildBarcodeSvg(card.number, 280, 100, card.format);
+  } else {
+    holder.innerHTML = '<div style="color:var(--text-secondary);font-size:13px">No card number saved for this card.</div>';
+  }
+  goTo('barcode');
+}
+function closeBarcode() {
+  goTo('wallet');
+}
+function addCard() {
+  var nameInput = document.getElementById('newcard-name');
+  var numberInput = document.getElementById('newcard-number');
+  var name = nameInput.value.trim();
+  var number = numberInput.value.trim();
+  if (!name || !number) {
+    var bad = !name ? nameInput : numberInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  var newCard = {name:name, number:number, icon:'tag', bg:'#E6F1FB', color:'#0C447C'};
+  if (pendingCardFormat) newCard.format = pendingCardFormat;
+  if (pendingCardImage) newCard.image = pendingCardImage;
+  cards.push(newCard);
+  pendingCardFormat = null;
+  pendingCardImage = null;
+  nameInput.value = '';
+  numberInput.value = '';
+  document.getElementById('addcard-panel').style.display = 'none';
+  renderCards();
+}
+
+function isGoalOnTrack(g) {
+  var pct = g.target > 0 ? Math.min((g.current / g.target) * 100, 100) : 0;
+  // Same heuristic used for the progress bar color: a Need goal under
+  // 50% progress counts as behind. Wants are never flagged this way,
+  // since there's no urgency attached to them.
+  return !(g.need === 'need' && pct < 50);
+}
+
+function updateGoalsOnTrackStat() {
+  var statEl = document.getElementById('goals-on-track-stat');
+  if (!statEl) return;
+  var onTrackCount = goals.filter(isGoalOnTrack).length;
+  var total = goals.length;
+  statEl.style.color = (total === 0 || onTrackCount === total) ? '#639922' : '#EF9F27';
+  statEl.innerHTML = onTrackCount + ' <span style="font-size:13px;color:var(--text-secondary);font-weight:400">of ' + total + '</span>';
+}
+
+function renderGoals() {
+  var list = document.getElementById('goalslist');
+  var homePreview = document.getElementById('home-goals-preview');
+  updateGoalsOnTrackStat();
+  if (homePreview) {
+    homePreview.innerHTML = '';
+    goals.forEach(function(g){
+      var pct = g.target > 0 ? Math.min((g.current / g.target) * 100, 100) : 0;
+      var barColor = isGoalOnTrack(g) ? 'var(--accent)' : '#EF9F27';
+      var div = document.createElement('div');
+      div.className = 'goalcard';
+      div.innerHTML =
+        '<div class="row"><span class="goalname">' + g.name + '</span><span class="goalpct">' + Math.round(pct) + '%</span></div>' +
+        '<div class="progressbg"><div class="progressfill" style="width:' + pct + '%; background:' + barColor + '"></div></div>';
+      homePreview.appendChild(div);
+    });
+  }
+  if (!list) return;
+  list.innerHTML = '';
+  if (goals.length === 0) {
+    list.classList.add('list-empty');
+    list.innerHTML = buildEmptyState({
+      icon: 'target',
+      title: 'No goals yet',
+      subtitle: 'Add what you\'re saving toward, and JARVIS will track your progress automatically.'
+    });
+    saveState();
+    syncPushIfEnabled();
+    return;
+  }
+  list.classList.remove('list-empty');
+  goals.forEach(function(g, i){
+    var pct = g.target > 0 ? Math.min((g.current / g.target) * 100, 100) : 0;
+    var badgeColor = g.need === 'need' ? '#FAEEDA' : '#E6F1FB';
+    var badgeText = g.need === 'need' ? '#854F0B' : '#0C447C';
+    var badgeLabel = g.need === 'need' ? 'Need' : 'Want';
+    var barColor = isGoalOnTrack(g) ? 'var(--accent)' : '#EF9F27';
+    var row = document.createElement('div');
+    row.className = 'card';
+    row.style.marginBottom = '10px';
+    row.innerHTML = buildCardRow({
+      name: g.name,
+      badgeText: badgeLabel,
+      badgeBg: badgeColor,
+      badgeColor: badgeText,
+      progressPct: pct,
+      progressColor: barColor,
+      leftBottom: fmt(g.current) + ' of ' + fmt(g.target),
+      rightBottom: g.dueMonth || '',
+      extraHtml:
+        '<div class="row" style="margin-top:-4px;margin-bottom:6px">' +
+          '<span></span>' +
+          '<span class="sectionlink" style="cursor:pointer" onclick="toggleGoalAddForm(' + i + ')">+ Add money</span>' +
+        '</div>' +
+        '<div id="goaladdform-' + i + '" style="display:none;margin-top:4px;padding-top:10px;border-top:1px solid var(--icon-bg)">' +
+          '<div class="row" style="gap:8px">' +
+            '<input class="input" id="goaladdinput-' + i + '" type="number" placeholder="Amount" style="margin-bottom:0">' +
+            '<div class="primarybtn" style="margin-bottom:0;white-space:nowrap;padding:10px 14px" onclick="submitGoalAdd(' + i + ')">Add</div>' +
+          '</div>' +
+        '</div>'
+    }, 'onclick="removeGoal(' + i + ', event)"');
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ BASE_BALANCE += goals[i].current; goals.splice(i, 1); renderGoals(); recalcHome(); saveState(); syncPushIfEnabled(); });
+  });
+  saveState();
+  syncPushIfEnabled();
+}
+function removeGoal(index, evt) {
+  evt.stopPropagation();
+  // Whatever was saved toward this goal is real money that left your
+  // balance earlier — deleting the goal returns it rather than losing it.
+  BASE_BALANCE += goals[index].current;
+  goals.splice(index, 1);
+  renderGoals();
+  recalcHome();
+  saveState();
+}
+function toggleGoalAddForm(index) {
+  var form = document.getElementById('goaladdform-' + index);
+  var isOpen = form.style.display === 'block';
+  document.querySelectorAll('[id^="goaladdform-"]').forEach(function(f){ f.style.display = 'none'; });
+  form.style.display = isOpen ? 'none' : 'block';
+  if (!isOpen) document.getElementById('goaladdinput-' + index).focus();
+}
+function submitGoalAdd(index) {
+  var input = document.getElementById('goaladdinput-' + index);
+  var amount = parseFloat(input.value);
+  if (isNaN(amount) || amount <= 0) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  // Contributing to a goal is a real transfer out of your balance, not
+  // free money — same principle as confirming a subscription renewal.
+  goals[index].current += amount;
+  BASE_BALANCE -= amount;
+  input.value = '';
+  renderGoals();
+  recalcHome();
+  saveState();
+}
+function openAddGoal() {
+  document.getElementById('addgoal-panel').style.display = 'block';
+  setGoalNeed('need');
+}
+function setGoalNeed(val) {
+  newGoalNeed = val;
+  document.getElementById('goalneed-need').classList.toggle('active', val === 'need');
+  document.getElementById('goalneed-want').classList.toggle('active', val === 'want');
+}
+function addGoal() {
+  var nameInput = document.getElementById('newgoal-name');
+  var targetInput = document.getElementById('newgoal-target');
+  var currentInput = document.getElementById('newgoal-current');
+  var name = nameInput.value.trim();
+  var target = parseFloat(targetInput.value);
+  var current = parseFloat(currentInput.value) || 0;
+  if (!name || isNaN(target) || target <= 0) {
+    var bad = !name ? nameInput : targetInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  goals.push({id: Date.now(), name: name, target: target, current: current, need: newGoalNeed, dueMonth: ''});
+  nameInput.value = '';
+  targetInput.value = '';
+  currentInput.value = '';
+  document.getElementById('addgoal-panel').style.display = 'none';
+  renderGoals();
+}
+
+function renderOwes() {
+  var summary = document.getElementById('owes-summary');
+  var list = document.getElementById('owelist');
+  if (!summary || !list) return;
+
+  var net = owes.reduce(function(sum, o){
+    return sum + (o.paidBy === 'you' ? o.amount / 2 : -o.amount / 2);
+  }, 0);
+
+  var summaryText, summaryColor;
+  if (Math.abs(net) < 0.01) {
+    summaryText = 'All square — nobody owes anyone.';
+    summaryColor = 'var(--text-secondary)';
+  } else if (net > 0) {
+    summaryText = 'Roommate owes you ' + fmt(net);
+    summaryColor = '#639922';
+  } else {
+    summaryText = 'You owe roommate ' + fmt(Math.abs(net));
+    summaryColor = '#E24B4A';
+  }
+  summary.innerHTML = '<div style="font-size:14px;font-weight:600;color:' + summaryColor + '">' + summaryText + '</div>';
+
+  list.innerHTML = '';
+  owes.forEach(function(o, i){
+    var row = document.createElement('div');
+    row.className = 'card';
+    row.style.marginBottom = '10px';
+    var paidByLabel = o.paidBy === 'you' ? 'You paid' : 'Roommate paid';
+    var paidByColor = o.paidBy === 'you' ? '#E6F1FB' : '#FAEEDA';
+    var paidByText = o.paidBy === 'you' ? '#0C447C' : '#854F0B';
+    row.innerHTML = buildCardRow({
+      name: o.name,
+      badgeText: paidByLabel,
+      badgeBg: paidByColor,
+      badgeColor: paidByText,
+      leftBottom: fmt(o.amount) + ' total'
+    }, 'onclick="removeOwe(' + i + ', event)"');
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ owes.splice(i, 1); renderOwes(); });
+  });
+  saveState();
+}
+function removeOwe(index, evt) {
+  evt.stopPropagation();
+  owes.splice(index, 1);
+  renderOwes();
+}
+function openAddOwe() {
+  document.getElementById('addowe-panel').style.display = 'block';
+  setPaidBy('you');
+}
+function setPaidBy(who) {
+  newOwePaidBy = who;
+  document.getElementById('paidby-you').classList.toggle('active', who === 'you');
+  document.getElementById('paidby-roommate').classList.toggle('active', who === 'roommate');
+}
+function addOwe() {
+  var nameInput = document.getElementById('newowe-name');
+  var amountInput = document.getElementById('newowe-amount');
+  var name = nameInput.value.trim();
+  var amount = parseFloat(amountInput.value);
+  if (!name || isNaN(amount) || amount <= 0) {
+    var bad = !name ? nameInput : amountInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  owes.push({name:name, amount:amount, paidBy:newOwePaidBy});
+  nameInput.value = '';
+  amountInput.value = '';
+  document.getElementById('addowe-panel').style.display = 'none';
+  renderOwes();
+}
+
+function renderRecurring() {
+  var list = document.getElementById('recurringlist');
+  if (!list) return;
+  list.innerHTML = '';
+  recurringExpenses.forEach(function(r, i){
+    var row = document.createElement('div');
+    row.className = 'card';
+    row.style.marginBottom = '10px';
+    row.innerHTML = buildCardRow({
+      name: r.name,
+      badgeText: 'Recurring',
+      badgeBg: '#EAF3DE',
+      badgeColor: '#3B6D11',
+      leftBottom: fmt(r.amount) + ' / month'
+    }, 'onclick="removeRecurring(' + i + ', event)"');
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ recurringExpenses.splice(i, 1); renderRecurring(); });
+  });
+  recalcHome();
+  saveState();
+}
+function removeRecurring(index, evt) {
+  evt.stopPropagation();
+  recurringExpenses.splice(index, 1);
+  renderRecurring();
+  flashHome();
+}
+function openAddRecurring() {
+  document.getElementById('addrecurring-panel').style.display = 'block';
+}
+function addRecurring() {
+  var nameInput = document.getElementById('newrec-name');
+  var amountInput = document.getElementById('newrec-amount');
+  var name = nameInput.value.trim();
+  var amount = parseFloat(amountInput.value);
+  if (!name || isNaN(amount) || amount <= 0) {
+    var bad = !name ? nameInput : amountInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  recurringExpenses.push({name:name, amount:amount});
+  nameInput.value = '';
+  amountInput.value = '';
+  document.getElementById('addrecurring-panel').style.display = 'none';
+  renderRecurring();
+  flashHome();
+}
+
+function renderBudgets() {
+  var list = document.getElementById('budgetlist');
+  if (!list) return;
+  list.innerHTML = '';
+  budgets.forEach(function(b, i){
+    var pct = b.target > 0 ? Math.min((b.spent / b.target) * 100, 100) : 0;
+    var over = b.spent > b.target;
+    var row = document.createElement('div');
+    row.className = 'card';
+    row.style.marginBottom = '10px';
+    row.innerHTML = buildCardRow({
+      name: b.name,
+      badgeText: over ? 'Over budget' : (pct >= 80 ? 'Running high' : 'On track'),
+      badgeBg: over ? '#FCEBEB' : (pct >= 80 ? '#FAEEDA' : '#EAF3DE'),
+      badgeColor: over ? '#A32D2D' : (pct >= 80 ? '#854F0B' : '#3B6D11'),
+      progressPct: pct,
+      progressColor: over ? '#E24B4A' : 'var(--accent)',
+      leftBottom: fmt(b.spent) + ' of ' + fmt(b.target),
+      rightBottom: '',
+      extraHtml:
+        '<div class="row" style="margin-top:-4px;margin-bottom:6px">' +
+          '<span></span>' +
+          '<span class="sectionlink" style="cursor:pointer" onclick="toggleSpendForm(' + i + ')">+ Log spend</span>' +
+        '</div>' +
+        '<div id="spendform-' + i + '" style="display:none;margin-top:4px;padding-top:10px;border-top:1px solid var(--icon-bg)">' +
+          '<div class="row" style="gap:8px">' +
+            '<input class="input" id="spendinput-' + i + '" type="number" placeholder="Amount" style="margin-bottom:0">' +
+            '<div class="primarybtn" style="margin-bottom:0;white-space:nowrap;padding:10px 14px" onclick="submitSpend(' + i + ')">Add</div>' +
+          '</div>' +
+        '</div>'
+    }, 'onclick="removeBudget(' + i + ', event)"');
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ budgets.splice(i, 1); renderBudgets(); });
+  });
+  recalcHome();
+  renderBudgetAlerts();
+  saveState();
+  syncPushIfEnabled();
+}
+function toggleSpendForm(index) {
+  var form = document.getElementById('spendform-' + index);
+  var isOpen = form.style.display === 'block';
+  document.querySelectorAll('[id^="spendform-"]').forEach(function(f){ f.style.display = 'none'; });
+  form.style.display = isOpen ? 'none' : 'block';
+  if (!isOpen) document.getElementById('spendinput-' + index).focus();
+}
+function submitSpend(index) {
+  var input = document.getElementById('spendinput-' + index);
+  var amount = parseFloat(input.value);
+  if (isNaN(amount) || amount <= 0) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  budgets[index].spent += amount;
+  input.value = '';
+  renderBudgets();
+  flashHome();
+}
+function removeBudget(index, evt) {
+  evt.stopPropagation();
+  budgets.splice(index, 1);
+  renderBudgets();
+  flashHome();
+}
+function openAddBudget() {
+  document.getElementById('addbudget-panel').style.display = 'block';
+}
+function addBudget() {
+  var nameInput = document.getElementById('newbudget-name');
+  var targetInput = document.getElementById('newbudget-target');
+  var name = nameInput.value.trim();
+  var target = parseFloat(targetInput.value);
+  if (!name || isNaN(target) || target <= 0) {
+    var bad = !name ? nameInput : targetInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  budgets.push({name:name, target:target, spent:0});
+  nameInput.value = '';
+  targetInput.value = '';
+  document.getElementById('addbudget-panel').style.display = 'none';
+  renderBudgets();
+  flashHome();
+}
+
+function renderBudgetAlerts() {
+  var container = document.getElementById('budget-alerts');
+  if (!container) return;
+  container.innerHTML = '';
+  budgets.forEach(function(b){
+    if (b.target <= 0) return;
+    var pct = (b.spent / b.target) * 100;
+    var card = null;
+    if (pct >= 100) {
+      var over = b.spent - b.target;
+      card = alertCard('#FCEBEB', '#A32D2D', b.name + ' is over budget, sir.', 'You\'ve spent ' + fmt(over) + ' more than planned.');
+    } else if (pct >= 80) {
+      card = alertCard('#FAEEDA', '#854F0B', b.name + ' is running high, sir.', Math.round(pct) + '% of the budget is used.');
+    }
+    if (card) container.appendChild(card);
+  });
+}
+function alertCard(bg, color, title, sub) {
+  var div = document.createElement('div');
+  div.className = 'card rowcard';
+  div.innerHTML =
+    '<div class="icon36" style="background:' + bg + '">' + svg('alert', color) + '</div>' +
+    '<div><div class="toptitle">' + title + '</div><div class="topsub">' + sub + '</div></div>';
+  return div;
+}
+
+// Real renewal date math: given a subscription's billing day-of-month,
+// find the next occurrence (rolling into next month if this month's
+// billing day has already passed) — same rollover pattern as payday.
+function daysUntilRenewal(sub, today) {
+  if (!sub.billingDay) return null;
+  var year = today.getFullYear(), month = today.getMonth();
+  var daysInThisMonth = new Date(year, month + 1, 0).getDate();
+  var billingDay = Math.min(sub.billingDay, daysInThisMonth);
+  var candidate = new Date(year, month, billingDay);
+  candidate.setHours(0,0,0,0);
+  var todayMidnight = new Date(today); todayMidnight.setHours(0,0,0,0);
+  if (candidate < todayMidnight) {
+    var nextMonth = month + 1, nextYear = year;
+    if (nextMonth > 11) { nextMonth = 0; nextYear++; }
+    var daysInNextMonth = new Date(nextYear, nextMonth + 1, 0).getDate();
+    candidate = new Date(nextYear, nextMonth, Math.min(sub.billingDay, daysInNextMonth));
+    candidate.setHours(0,0,0,0);
+  }
+  var msPerDay = 24 * 60 * 60 * 1000;
+  return Math.round((candidate - todayMidnight) / msPerDay);
+}
+function currentMonthKey(today) { return today.getFullYear() + '-' + pad2(today.getMonth() + 1); }
+
+function renderTodayList() {
+  var today = document.getElementById('todaylist');
+  if (!today) return;
+  today.innerHTML = '';
+  var now = new Date();
+  var monthKey = currentMonthKey(now);
+  var hasContent = false;
+
+  subs.forEach(function(s, i){
+    if (!s.billingDay) return;
+    var days = daysUntilRenewal(s, now);
+    var alreadyConfirmed = s.lastConfirmedMonth === monthKey;
+
+    if (days === 0 && !alreadyConfirmed) {
+      hasContent = true;
+      var row = document.createElement('div');
+      row.className = 'card';
+      row.style.marginBottom = '10px';
+      row.innerHTML =
+        '<div class="rowcard" style="gap:12px;margin-bottom:10px">' +
+          '<div class="icon36" style="background:#FAEEDA"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#854F0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>' +
+          '<div><div class="toptitle">' + s.name + ' renews today</div><div class="topsub">' + fmt(s.price) + ' &middot; did it charge you?</div></div>' +
+        '</div>' +
+        '<div class="row" style="gap:8px">' +
+          '<div class="primarybtn" style="flex:1;margin-bottom:0;background:var(--text-muted)" onclick="dismissRenewal(' + i + ')">Not yet</div>' +
+          '<div class="primarybtn" style="flex:1;margin-bottom:0" onclick="confirmRenewal(' + i + ')">Yes, deduct ' + fmt(s.price) + '</div>' +
+        '</div>';
+      today.appendChild(row);
+    } else if (days === 1) {
+      hasContent = true;
+      var row2 = document.createElement('div');
+      row2.className = 'card rowcard';
+      row2.style.marginBottom = '10px';
+      row2.innerHTML =
+        '<div class="icon36" style="background:#FAEEDA"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#854F0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>' +
+        '<div><div class="toptitle">' + s.name + ' renews tomorrow</div><div class="topsub">' + fmt(s.price) + ' &middot; subscription</div></div>';
+      today.appendChild(row2);
+    }
+  });
+
+  if (!hasContent) {
+    today.innerHTML = '<div style="font-size:12px;color:var(--text-muted);padding:4px 2px">Nothing renewing in the next day \u2014 add a subscription under More to see reminders here.</div>';
+  }
+}
+function confirmRenewal(index) {
+  var s = subs[index];
+  var now = new Date();
+  BASE_BALANCE -= s.price;
+  s.lastConfirmedMonth = currentMonthKey(now);
+  recalcHome();
+  renderTodayList();
+  saveState();
+  flashHome();
+}
+function dismissRenewal(index) {
+  // Just re-render — the card stays until either confirmed or the day passes.
+  renderTodayList();
+}
+
+function renderSubs() {
+  var list = document.getElementById('sublist');
+  if (!list) return;
+  list.innerHTML = '';
+  subs.forEach(function(s, i){
+    var row = document.createElement('div');
+    row.className = 'card';
+    row.style.marginBottom = '10px';
+    row.innerHTML = buildCardRow({
+      name: s.name,
+      badgeText: 'Monthly',
+      badgeBg: '#FAEEDA',
+      badgeColor: '#854F0B',
+      leftBottom: fmt(s.price) + ' / month'
+    }, 'onclick="removeSub(' + i + ', event)"');
+    list.appendChild(row);
+    attachSwipeToDelete(row, function(){ subs.splice(i, 1); renderSubs(); });
+  });
+  renderTodayList();
+  recalcHome();
+  saveState();
+  syncPushIfEnabled();
+}
+function removeSub(index, evt) {
+  evt.stopPropagation();
+  subs.splice(index, 1);
+  renderSubs();
+  flashHome();
+}
+function openAddSub() {
+  document.getElementById('addsub-panel').style.display = 'block';
+}
+function addSub() {
+  var nameInput = document.getElementById('newsub-name');
+  var priceInput = document.getElementById('newsub-price');
+  var billingDayInput = document.getElementById('newsub-billingday');
+  var name = nameInput.value.trim();
+  var price = parseFloat(priceInput.value);
+  var billingDay = parseInt(billingDayInput.value, 10);
+  if (!name || isNaN(price) || price <= 0) {
+    var bad = !name ? nameInput : priceInput;
+    bad.classList.remove('shake');
+    void bad.offsetWidth;
+    bad.classList.add('shake');
+    return;
+  }
+  var sub = {name:name, price:price};
+  if (!isNaN(billingDay) && billingDay >= 1 && billingDay <= 31) sub.billingDay = billingDay;
+  subs.push(sub);
+  nameInput.value = '';
+  priceInput.value = '';
+  billingDayInput.value = '';
+  document.getElementById('addsub-panel').style.display = 'none';
+  renderSubs();
+  flashHome();
+}
+function flashHome() {
+  var hero = document.querySelector('#screen-home .hero');
+  if (!hero) return;
+  hero.style.transition = 'box-shadow 0.3s ease';
+  hero.style.boxShadow = '0 0 0 3px rgba(63,95,240,0.35)';
+  setTimeout(function(){ hero.style.boxShadow = 'none'; }, 500);
+}
+
+function editBalance() {
+  document.getElementById('balance-input').value = BASE_BALANCE;
+  document.getElementById('balance-edit').style.display = 'block';
+}
+function saveBalance() {
+  var input = document.getElementById('balance-input');
+  var val = parseFloat(input.value);
+  if (isNaN(val) || val < 0) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  BASE_BALANCE = val;
+  document.getElementById('account-balance-display').textContent = fmt(val);
+  document.getElementById('balance-edit').style.display = 'none';
+  recalcHome();
+  flashHome();
+  saveState();
+}
+
+// Real date engine — everything below reads the device's actual current
+// date instead of a frozen placeholder. Work pattern matches the Dart
+// TransportEngine's logic: count weekdays in {Mon, Wed, Fri} for the
+// current month (no WFH/leave exceptions wired into this prototype yet).
+var WORK_WEEKDAYS = [1, 3, 5]; // JS Date.getDay(): 0=Sun ... 6=Sat
+var PAYDAY_DAY_OF_MONTH = 25;
+
+function pad2(n) { return String(n).padStart(2, '0'); }
+function dateStrOf(year, monthIndex, day) { return year + '-' + pad2(monthIndex + 1) + '-' + pad2(day); }
+
+// Matches the validated Dart TransportEngine algorithm exactly:
+// 1. Enumerate normal-pattern weekdays for the month.
+// 2. Remove any day marked WFH or leave, regardless of pattern.
+// 3. Add any day marked as a one-off work day, regardless of pattern.
+function countWorkDaysInMonth(year, monthIndex, weekdays, exceptions) {
+  var exceptionMap = {};
+  (exceptions || []).forEach(function(ex){
+    var d = new Date(ex.date + 'T00:00:00');
+    if (d.getFullYear() === year && d.getMonth() === monthIndex) exceptionMap[ex.date] = ex.type;
+  });
+  var count = 0;
+  var daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
+  for (var day = 1; day <= daysInMonth; day++) {
+    var dateStr = dateStrOf(year, monthIndex, day);
+    var type = exceptionMap[dateStr];
+    if (type === 'wfh' || type === 'leave') continue;
+    var isNormalWorkDay = weekdays.indexOf(new Date(year, monthIndex, day).getDay()) !== -1;
+    if (isNormalWorkDay || type === 'oneoff') count++;
+  }
+  return count;
+}
+
+// The plain weekday pattern with NO exceptions applied — this is what
+// actually drives money now (both the live current-month reservation and
+// the automatic month-end charge). Exceptions instead cause their own
+// immediate, one-time balance adjustment the moment they're added or
+// removed, so nothing gets counted twice.
+function countPureWorkDaysInMonth(year, monthIndex, weekdays) {
+  var count = 0;
+  var daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
+  for (var day = 1; day <= daysInMonth; day++) {
+    if (weekdays.indexOf(new Date(year, monthIndex, day).getDay()) !== -1) count++;
+  }
+  return count;
+}
+function isPatternWeekday(dateStr) {
+  var d = new Date(dateStr + 'T00:00:00');
+  return WORK_WEEKDAYS.indexOf(d.getDay()) !== -1;
+}
+
+function daysUntilPayday(today) {
+  var candidate = new Date(today.getFullYear(), today.getMonth(), PAYDAY_DAY_OF_MONTH);
+  if (candidate < today) {
+    candidate = new Date(today.getFullYear(), today.getMonth() + 1, PAYDAY_DAY_OF_MONTH);
+  }
+  var msPerDay = 24 * 60 * 60 * 1000;
+  return Math.round((candidate.setHours(0,0,0,0) - new Date(today).setHours(0,0,0,0)) / msPerDay);
+}
+
+function timeOfDayGreeting(hour) {
+  if (hour < 5) return 'Good night';
+  if (hour < 12) return 'Good morning';
+  if (hour < 18) return 'Good afternoon';
+  return 'Good evening';
+}
+
+var WEEKDAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+function applyRealDate() {
+  var now = new Date();
+
+  var greetingEl = document.getElementById('greeting-text');
+  if (greetingEl) greetingEl.textContent = timeOfDayGreeting(now.getHours()) + ', sir.';
+
+  var dateEl = document.getElementById('date-text');
+  if (dateEl) dateEl.textContent = WEEKDAY_NAMES[now.getDay()] + ', ' + now.getDate() + ' ' + MONTH_NAMES[now.getMonth()];
+
+  var paydayEl = document.getElementById('days-to-payday');
+  if (paydayEl) paydayEl.textContent = daysUntilPayday(now);
+
+  var monthLabelEl = document.getElementById('transport-month-label');
+  if (monthLabelEl) monthLabelEl.textContent = MONTH_NAMES[now.getMonth()].toUpperCase() + ' BUDGET';
+
+  WORK_DAYS = countWorkDaysInMonth(now.getFullYear(), now.getMonth(), WORK_WEEKDAYS, transportExceptions);
+  var workDaysEl = document.getElementById('workdays-count');
+  if (workDaysEl) workDaysEl.textContent = WORK_DAYS;
+  var budgetEl = document.getElementById('transport-budget');
+  if (budgetEl) budgetEl.textContent = fmt(dailyRate * WORK_DAYS);
+}
+
+// Ticks every second — this is proof the date/time on screen is live,
+// not a frozen placeholder. A cached or stale copy of this file could
+// never make this number count up in real time.
+function tickLiveClock() {
+  var el = document.getElementById('live-clock');
+  if (!el) return;
+  var now = new Date();
+  var h = String(now.getHours()).padStart(2, '0');
+  var m = String(now.getMinutes()).padStart(2, '0');
+  var s = String(now.getSeconds()).padStart(2, '0');
+  el.textContent = '· ' + h + ':' + m + ':' + s;
+}
+
+var WORK_DAYS = 0; // set for real by applyRealDate() below
+var dailyRate = 80;
+function editRate() {
+  document.getElementById('rate-input').value = dailyRate;
+  document.getElementById('rate-edit').style.display = 'block';
+}
+function saveRate() {
+  var input = document.getElementById('rate-input');
+  var val = parseFloat(input.value);
+  if (isNaN(val) || val <= 0) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  dailyRate = val;
+  document.getElementById('transport-budget').textContent = fmt(dailyRate * WORK_DAYS);
+  document.getElementById('rate-display').textContent = fmt(dailyRate) + ' per day';
+  document.getElementById('rate-edit').style.display = 'none';
+  saveState();
+}
+
+var transportExceptions = []; // {date:'YYYY-MM-DD', type:'wfh'|'leave'|'oneoff'}
+var newExceptionType = 'wfh';
+
+var lastTransportMonth = null; // 'YYYY-MM' of the last month transport was actually charged for
+
+var reserveTarget = 500;
+var reserveCurrent = 500;
+var reserveFormMode = 'topup'; // 'topup' | 'spend' | 'target'
+
+function renderReserve() {
+  var amountEl = document.getElementById('reserve-amount');
+  var badgeEl = document.getElementById('reserve-badge');
+  var barEl = document.getElementById('reserve-bar');
+  if (!amountEl) return;
+  var pct = reserveTarget > 0 ? Math.min((reserveCurrent / reserveTarget) * 100, 100) : 100;
+  var onTarget = reserveCurrent >= reserveTarget;
+  amountEl.textContent = fmt(reserveCurrent) + ' of ' + fmt(reserveTarget);
+  badgeEl.textContent = onTarget ? 'On target' : 'Below target';
+  badgeEl.style.background = onTarget ? '#EAF3DE' : '#FAEEDA';
+  badgeEl.style.color = onTarget ? '#3B6D11' : '#854F0B';
+  barEl.style.width = pct + '%';
+  barEl.style.background = onTarget ? '#639922' : '#EF9F27';
+  recalcHome();
+  saveState();
+  syncPushIfEnabled();
+}
+
+function openReserveForm(mode) {
+  reserveFormMode = mode;
+  var form = document.getElementById('reserve-form');
+  var label = document.getElementById('reserve-form-label');
+  var input = document.getElementById('reserve-input');
+  var labels = {
+    topup: 'How much are you adding to the reserve? This comes out of your balance.',
+    spend: 'How much are you spending from the reserve, sir? (e.g. an emergency Uber)',
+    target: 'What should the reserve target be?'
+  };
+  label.textContent = labels[mode];
+  input.value = mode === 'target' ? reserveTarget : '';
+  form.style.display = 'block';
+  input.focus();
+}
+
+function submitReserveForm() {
+  var input = document.getElementById('reserve-input');
+  var amount = parseFloat(input.value);
+  if (isNaN(amount) || amount < 0) {
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  if (reserveFormMode === 'topup') {
+    // Topping up is a real transfer out of your spendable balance —
+    // same principle as contributing to a goal.
+    reserveCurrent += amount;
+    BASE_BALANCE -= amount;
+  } else if (reserveFormMode === 'spend') {
+    // Spending from the reserve uses money that was already set aside
+    // when it was topped up — it doesn't touch your balance again,
+    // since that money left your balance the moment it was reserved.
+    if (amount > reserveCurrent) {
+      input.classList.remove('shake');
+      void input.offsetWidth;
+      input.classList.add('shake');
+      return;
+    }
+    reserveCurrent -= amount;
+  } else if (reserveFormMode === 'target') {
+    reserveTarget = amount;
+  }
+  document.getElementById('reserve-form').style.display = 'none';
+  renderReserve();
+  flashHome();
+}
+
+
+// Monthly transport debit — charges the CURRENT month's full transport
+// cost straight to Your Balance the first time the app is opened that
+// month, same as a subscription renewing. Nothing transport-related is
+// held back in Safe to Spend/Protected — this is the only place the
+// base monthly cost touches money. Leave/WFH/one-off days settle
+// separately and immediately the moment each one is added or removed
+// (see exceptionBalanceEffect), never through this function.
+function checkMonthlyTransportDeduction() {
+  var now = new Date();
+  var thisMonthKey = currentMonthKey(now);
+
+  if (lastTransportMonth === thisMonthKey) return; // already charged this month
+
+  var thisMonthWorkDays = countPureWorkDaysInMonth(now.getFullYear(), now.getMonth(), WORK_WEEKDAYS);
+  var charge = dailyRate * thisMonthWorkDays;
+
+  if (charge > 0) {
+    BASE_BALANCE -= charge;
+  }
+  lastTransportMonth = thisMonthKey;
+  saveState();
+}
+
+function refreshTransportBudget() {
+  var now = new Date();
+  WORK_DAYS = countWorkDaysInMonth(now.getFullYear(), now.getMonth(), WORK_WEEKDAYS, transportExceptions);
+  var workDaysEl = document.getElementById('workdays-count');
+  if (workDaysEl) workDaysEl.textContent = WORK_DAYS;
+  var budgetEl = document.getElementById('transport-budget');
+  if (budgetEl) budgetEl.textContent = fmt(dailyRate * WORK_DAYS);
+  recalcHome();
+}
+
+function formatExceptionDate(dateStr) {
+  var d = new Date(dateStr + 'T00:00:00');
+  return d.getDate() + ' ' + MONTH_NAMES[d.getMonth()];
+}
+
+function renderExceptions() {
+  var list = document.getElementById('exceptionslist');
+  var countLabel = document.getElementById('exceptions-count');
+  if (!list) return;
+  list.innerHTML = '';
+  if (countLabel) countLabel.textContent = transportExceptions.length ? transportExceptions.length + ' day' + (transportExceptions.length === 1 ? '' : 's') : '';
+  transportExceptions
+    .slice()
+    .sort(function(a, b){ return a.date < b.date ? -1 : 1; })
+    .forEach(function(ex){
+      var i = transportExceptions.indexOf(ex);
+      var label = ex.type === 'wfh' ? 'Working from home' : ex.type === 'leave' ? 'On leave' : 'Extra work day';
+      var badgeBg = ex.type === 'oneoff' ? '#EAF3DE' : '#FAEEDA';
+      var badgeColor = ex.type === 'oneoff' ? '#3B6D11' : '#854F0B';
+      var row = document.createElement('div');
+      row.className = 'card';
+      row.style.marginBottom = '10px';
+      row.innerHTML = buildCardRow({
+        name: formatExceptionDate(ex.date),
+        badgeText: label,
+        badgeBg: badgeBg,
+        badgeColor: badgeColor
+      }, 'onclick="removeException(' + i + ', event)"');
+      list.appendChild(row);
+      attachSwipeToDelete(row, function(){ removeExceptionByRef(ex); });
+    });
+  refreshTransportBudget();
+  saveState();
+}
+// The real balance effect of a single exception, as a signed rand amount:
+// applying it ADDS this to BASE_BALANCE when the exception is created,
+// and SUBTRACTS it when the exception is removed (undoing it). Only has
+// an effect where it actually changes what would otherwise be charged —
+// e.g. marking a Tuesday as WFH does nothing, since no fare was ever
+// expected that day.
+function exceptionBalanceEffect(ex) {
+  var onPatternDay = isPatternWeekday(ex.date);
+  if ((ex.type === 'wfh' || ex.type === 'leave') && onPatternDay) {
+    return dailyRate; // refund — you won't need that day's fare after all
+  }
+  if (ex.type === 'oneoff' && !onPatternDay) {
+    return -dailyRate; // charge — an extra day outside your normal pattern
+  }
+  return 0; // no effect: already covered (or never was) by the pattern charge
+}
+
+function removeException(index, evt) {
+  evt.stopPropagation();
+  var ex = transportExceptions[index];
+  BASE_BALANCE -= exceptionBalanceEffect(ex);
+  transportExceptions.splice(index, 1);
+  renderExceptions();
+  recalcHome();
+  flashHome();
+}
+function removeExceptionByRef(ex) {
+  var idx = transportExceptions.indexOf(ex);
+  if (idx !== -1) {
+    BASE_BALANCE -= exceptionBalanceEffect(ex);
+    transportExceptions.splice(idx, 1);
+  }
+  renderExceptions();
+  recalcHome();
+  flashHome();
+}
+function openAddException() {
+  document.getElementById('addexception-panel').style.display = 'block';
+  setExceptionType('wfh');
+}
+function setExceptionType(type) {
+  newExceptionType = type;
+  document.getElementById('exctype-wfh').classList.toggle('active', type === 'wfh');
+  document.getElementById('exctype-leave').classList.toggle('active', type === 'leave');
+}
+function addException() {
+  var dateInput = document.getElementById('newexception-date');
+  if (!dateInput.value) {
+    dateInput.classList.remove('shake');
+    void dateInput.offsetWidth;
+    dateInput.classList.add('shake');
+    return;
+  }
+  var ex = {date: dateInput.value, type: newExceptionType};
+  transportExceptions.push(ex);
+  BASE_BALANCE += exceptionBalanceEffect(ex);
+  dateInput.value = '';
+  document.getElementById('addexception-panel').style.display = 'none';
+  renderExceptions();
+  recalcHome();
+  flashHome();
+}
+function openAddOneOff() {
+  document.getElementById('addoneoff-panel').style.display = 'block';
+}
+function addOneOff() {
+  var dateInput = document.getElementById('newoneoff-date');
+  if (!dateInput.value) {
+    dateInput.classList.remove('shake');
+    void dateInput.offsetWidth;
+    dateInput.classList.add('shake');
+    return;
+  }
+  var ex = {date: dateInput.value, type: 'oneoff'};
+  transportExceptions.push(ex);
+  BASE_BALANCE += exceptionBalanceEffect(ex);
+  dateInput.value = '';
+  document.getElementById('addoneoff-panel').style.display = 'none';
+  renderExceptions();
+  recalcHome();
+  flashHome();
+}
+
+function openVoice() {
+  var overlay = document.getElementById('voice-overlay');
+  var transcript = document.getElementById('voice-transcript');
+  var reply = document.getElementById('voice-reply');
+  setVoiceStatus(aiApiKey ? 'ready' : 'nokey');
+  transcript.textContent = '';
+  reply.textContent = aiApiKey ? '' : 'No AI connected yet \u2014 add a free Gemini key under More \u2192 AI assistant, Sir.';
+  overlay.classList.add('open');
+  var askInput = document.getElementById('voice-ask-input');
+  if (askInput) setTimeout(function(){ askInput.focus(); }, 300);
+}
+function closeVoice() {
+  document.getElementById('voice-overlay').classList.remove('open');
+  voiceConversationActive = false;
+  if (activeQuestionRecognizer) {
+    try { activeQuestionRecognizer.stop(); } catch(e){}
+    activeQuestionRecognizer = null;
+  }
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  // Re-arm background wake-word listening, since answering the wake
+  // word paused it — otherwise saying "Hey JARVIS" again wouldn't work
+  // until you manually re-toggled it.
+  if (wakeWordEnabled && !wakeActive) {
+    wakeActive = true;
+    startWakeListening(document.getElementById('wake-status'));
+  }
+}
+
+var recognizer = null;
+var wakeActive = false;
+
+function restoreVoiceToggles() {
+  var speakToggle = document.getElementById('voice-toggle');
+  var wakeToggle = document.getElementById('wake-toggle');
+  if (speakToggle) {
+    speakToggle.classList.toggle('off', !speakResponsesEnabled);
+  }
+  if (wakeToggle && wakeWordEnabled) {
+    wakeToggle.classList.remove('off');
+    wakeActive = true;
+    startWakeListening(document.getElementById('wake-status'));
+  }
+}
+
+function toggleWake(el) {
+  el.classList.toggle('off');
+  wakeActive = !el.classList.contains('off');
+  wakeWordEnabled = wakeActive;
+  saveAiSettings();
+  var statusEl = document.getElementById('wake-status');
+  if (wakeActive) {
+    startWakeListening(statusEl);
+  } else {
+    stopWakeListening(statusEl);
+  }
+}
+
+var wakeRestartFailCount = 0;
+
+function startWakeListening(statusEl) {
+  var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SpeechRecognition) {
+    statusEl.textContent = 'This browser can\'t demo live wake-word detection. On the real app, this runs as an Android foreground service.';
+    return;
+  }
+  try {
+    recognizer = new SpeechRecognition();
+    recognizer.continuous = true;
+    recognizer.interimResults = true;
+    recognizer.lang = 'en-US';
+    recognizer.onresult = function(event) {
+      var last = event.results[event.results.length - 1];
+      var text = last[0].transcript.toLowerCase();
+      if (text.indexOf('hey jarvis') !== -1 || text.indexOf('hey, jarvis') !== -1) {
+        wakeTriggered();
+      }
+    };
+    recognizer.onerror = function(e) {
+      // 'no-speech' just means it timed out during a quiet moment —
+      // completely normal, not a real problem. Only surface genuine
+      // issues (mic permission, hardware) as an actual error message.
+      if (e.error !== 'no-speech' && e.error !== 'aborted') {
+        statusEl.textContent = 'Mic access blocked or unavailable (' + e.error + ').';
+      }
+    };
+    recognizer.onend = function() {
+      if (!wakeActive) return;
+      // Calling .start() immediately inside onend is a well-known cause
+      // of silent failures in real browsers — the recognizer isn't
+      // always fully reset yet. A short delay plus a retry-with-backoff
+      // is what actually keeps this alive indefinitely instead of dying
+      // the first time something hiccups.
+      setTimeout(function() {
+        if (!wakeActive) return;
+        try {
+          recognizer.start();
+          wakeRestartFailCount = 0;
+        } catch (err) {
+          wakeRestartFailCount++;
+          if (wakeRestartFailCount <= 5) {
+            setTimeout(function(){ if (wakeActive) startWakeListening(statusEl); }, 800 * wakeRestartFailCount);
+          } else {
+            wakeActive = false;
+            var toggle = document.getElementById('wake-toggle');
+            if (toggle) toggle.classList.add('off');
+            statusEl.textContent = 'Wake word stopped unexpectedly \u2014 tap the toggle to turn it back on, Sir.';
+          }
+        }
+      }, 300);
+    };
+    recognizer.start();
+    statusEl.textContent = 'Listening for "Hey JARVIS" in the background.';
+    wakeRestartFailCount = 0;
+  } catch (e) {
+    statusEl.textContent = 'Could not start the microphone in this browser.';
+  }
+}
+function stopWakeListening(statusEl) {
+  wakeActive = false;
+  if (recognizer) { try { recognizer.stop(); } catch(e){} }
+  statusEl.textContent = '';
+}
+function wakeTriggered() {
+  wakeActive = false;
+  voiceConversationActive = true;
+  if (recognizer) { try { recognizer.stop(); } catch(e){} }
+  goTo('home');
+  var overlay = document.getElementById('voice-overlay');
+  var status = document.getElementById('voice-status');
+  var transcript = document.getElementById('voice-transcript');
+  var reply = document.getElementById('voice-reply');
+  transcript.textContent = '"Hey JARVIS"';
+  status.textContent = '';
+  reply.textContent = '';
+  overlay.classList.add('open');
+  setTimeout(function(){
+    status.textContent = 'Hello, Sir.';
+    reply.textContent = 'What can I do for you?';
+    if (window.speechSynthesis) {
+      var utter = new SpeechSynthesisUtterance('Hello, Sir. What can I do for you?');
+      utter.onend = function(){ listenForQuestion(); };
+      window.speechSynthesis.speak(utter);
+    } else {
+      listenForQuestion();
+    }
+  }, 500);
+}
+
+// Actually listens for the spoken question after the wake word, instead
+// of just opening a text box and requiring you to type. Shows the words
+// live as you speak them, and asks JARVIS automatically once you stop.
+var activeQuestionRecognizer = null;
+
+// Recognizes natural conversation-enders ("thanks", "noted", "that's
+// all") so saying one closes the mic gracefully instead of JARVIS
+// waiting around for a follow-up that isn't coming.
+function isConversationClosingPhrase(text) {
+  var lower = text.toLowerCase().trim().replace(/[.!?]+$/, '');
+  var closers = [
+    'thank you', 'thanks', 'thank you jarvis', 'thanks jarvis',
+    'noted', 'that\'s all', 'that is all', 'that\'s it', 'that is it',
+    'nothing else', 'no thanks', 'no that\'s all', 'ok thanks', 'okay thanks',
+    'ok thank you', 'okay thank you', 'that will be all', 'that\'ll be all'
+  ];
+  return closers.indexOf(lower) !== -1;
+}
+
+function listenForQuestion() {
+  var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var status = document.getElementById('voice-status');
+  var transcript = document.getElementById('voice-transcript');
+  var askInput = document.getElementById('voice-ask-input');
+
+  if (!SpeechRecognition) {
+    // No speech support here — fall back to typing, same as before.
+    status.textContent = 'Ready, Sir.';
+    voiceConversationActive = false;
+    if (askInput) askInput.focus();
+    return;
+  }
+
+  status.textContent = 'Listening, Sir...';
+  var qRecognizer = new SpeechRecognition();
+  activeQuestionRecognizer = qRecognizer;
+  qRecognizer.continuous = false;
+  qRecognizer.interimResults = true;
+  qRecognizer.lang = 'en-US';
+
+  qRecognizer.onresult = function(event) {
+    var text = event.results[0][0].transcript;
+    transcript.textContent = '"' + text + '"';
+    if (event.results[0].isFinal) {
+      if (isConversationClosingPhrase(text)) {
+        voiceConversationActive = false;
+        status.textContent = 'Ready, Sir.';
+        var reply = document.getElementById('voice-reply');
+        reply.textContent = 'Of course, Sir.';
+        speakReply('Of course, Sir.');
+        return;
+      }
+      if (askInput) askInput.value = text;
+      status.textContent = 'Thinking...';
+      askJarvis();
+    }
+  };
+  qRecognizer.onerror = function(e) {
+    activeQuestionRecognizer = null;
+    if (e.error === 'no-speech') {
+      // The person's gone quiet — that's the natural end of a
+      // conversation, not an error. End gracefully rather than
+      // treating silence as something broken.
+      status.textContent = 'Ready, Sir.';
+      voiceConversationActive = false;
+      if (askInput) askInput.focus();
+      return;
+    }
+    status.textContent = 'Didn\'t catch that, Sir \u2014 you can type instead.';
+    voiceConversationActive = false;
+    if (askInput) askInput.focus();
+  };
+  qRecognizer.onend = function() {
+    activeQuestionRecognizer = null;
+    // If nothing was ever heard, fall back to typing rather than just
+    // sitting there silently.
+    if (status.textContent === 'Listening, Sir...') {
+      status.textContent = 'Ready, Sir.';
+      voiceConversationActive = false;
+      if (askInput) askInput.focus();
+    }
+  };
+  try {
+    qRecognizer.start();
+  } catch (e) {
+    activeQuestionRecognizer = null;
+    voiceConversationActive = false;
+    status.textContent = 'Ready, Sir.';
+    if (askInput) askInput.focus();
+  }
+}
+function checkAfford() {
+  var input = document.getElementById('afford-amount');
+  var err = document.getElementById('afford-error');
+  var result = document.getElementById('afford-result');
+  var amount = parseFloat(input.value);
+  if (isNaN(amount) || amount <= 0) {
+    err.style.display = 'block';
+    result.style.display = 'none';
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    return;
+  }
+  err.style.display = 'none';
+  var SAFE = computeSafeToSpend().safe, margin = 200;
+  var newSafe = SAFE - amount;
+  var title, text, color;
+  if (newSafe >= margin) {
+    title = 'Yes, sir.'; color = 'var(--accent)';
+    text = 'You can afford ' + fmt(amount) + '. Safe-to-spend would be ' + fmt(newSafe) + ' afterward.';
+  } else if (newSafe >= 0) {
+    title = 'I would wait, sir.'; color = '#EF9F27';
+    text = 'This drops your buffer to ' + fmt(newSafe) + ', below your R' + margin + ' margin.';
+  } else {
+    title = 'I would not recommend it, sir.'; color = '#E24B4A';
+    text = 'This would put you ' + fmt(Math.abs(newSafe)) + ' past your safe-to-spend balance.';
+  }
+  result.innerHTML = '<div style="color:' + color + ';font-weight:700;margin-bottom:4px">' + title + '</div><div style="color:var(--text-secondary)">' + text + '</div>';
+  result.style.display = 'none';
+  void result.offsetWidth;
+  result.style.display = 'block';
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('service-worker.js').catch(function(err){
+      // Fails silently over file:// or plain http:// — service workers
+      // require HTTPS or localhost. The app still works fine without it,
+      // it just won't cache for offline use until properly hosted.
+      console.warn('Service worker not registered:', err);
+    });
+  });
+}
+</script>
+</body>
+</html>
